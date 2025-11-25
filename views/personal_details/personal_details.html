@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Details / Registration</title>
+
+<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="/views/personal_details/personal_details.css"/>
+<script id="applicationScript" type="text/javascript" src="/views/personal_details/personal_details.js"></script>
+<script>
+// Ensure application object exists before navigator.js loads
+if (typeof window.application === 'undefined') {
+    window.application = {};
+}
+</script>
+<script id="navigator" type="text/javascript" src="{{ url_for('static', filename='navigator.js') }}"></script>
+<script id="version-loader" type="text/javascript" src="{{ url_for('static', filename='version-loader.js') }}"></script>
+
+</head>
+<body>
+<div id="loadingModal" style="
+    display:none; 
+    position:fixed; 
+    top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,0.5); 
+    color:white; font-size:1.5rem; 
+    text-align:center; padding-top:20%;
+    z-index:9999;">
+    🔄 Please wait, calculation in progress...
+</div>
+<div id="Personal_Details__Registration">
+	<svg class="Rectangle_78">
+		<rect id="Rectangle_78" rx="0" ry="0" x="0" y="0" width="441" height="1080">
+		</rect>
+	</svg>
+	<div id="Btn_Help" onclick="application.goToHelp(event)">
+		<span>Help</span>
+	</div>
+	<div id="Btn_Imprint" onclick="application.goToImprint(event)">
+		<span>Imprint</span>
+	</div>
+	<div id="Btn_PrivacyPolicy" onclick="application.goToPrivacyPolicy(event)">
+		<span>Privacy Policy</span>
+	</div>
+	<img id="Logo_EAsyAnon_AutoAudit" src="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }}" srcset="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }} 1x, {{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit@2x.png') }} 2x">
+	</img>	
+	<div id="EAsyAnon_AutoAudit__Version_10">
+		<span>EAsyAnon AutoAudit <br/>Version: 1.0</span>
+	</div>
+	<div id="Btn_Load" class="Men__Button_hell" onclick="application.goToLoad(event)">
+		<div id="Group_643">
+			<svg class="Rectangle_26">
+				<rect id="Rectangle_26" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Load">
+				<span>Load</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Config" class="Men__Button_hell" onclick="application.goToConfig(event)">
+		<div id="Group_643_">
+			<svg class="Rectangle_26_">
+				<rect id="Rectangle_26_" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Config">
+				<span>Config</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Calculate" class="Men__Button_hell" onclick="application.goToCalculate(event)">
+		<div id="Group_643_ba">
+			<svg class="Rectangle_26_ba">
+				<rect id="Rectangle_26_ba" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Calculate">
+				<span>Calculate</span>
+			</div>
+		</div>
+	</div>
+	<div id="Group_664">
+		<svg class="Path_191" viewBox="0 -0.081 382.757 45.081">
+			<path id="Path_191" d="M 0 0 L 363.0104675292969 -0.0810546875 C 374.2945556640625 -0.0810546875 382.7568359375 10.6159782409668 382.7568359375 22.15478515625 C 382.7568359375 35.46879196166992 373.8661193847656 44.8494873046875 360.8460083007812 44.8494873046875 L 0 45 L 0 0 Z">
+			</path>
+		</svg>
+		<div id="PERSONAL_DETAILS">
+			<span>PERSONAL DETAILS</span>
+		</div>
+	</div>
+	<div id="Group_662">
+		<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+			<g id="Group_662" data-name="Group 662" transform="translate(-697 -229.122)">
+				<path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				<line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+			</g>
+		</svg>
+	</div>
+
+
+	<div id="Registration">
+		<span>Registration</span>
+	</div>
+	<div id="Full_Name">
+		<span>Full Name</span>
+	</div>
+	<div id="Adress">
+		<span>Adress</span>
+	</div>
+	<!--<div class="form-container">-->
+    <form id="personal-details-form" method="POST" action="/submit_personal-details">
+            <div id="first-name-container" class="form-group">
+                <input type="text" id="first-name" name="first_name" placeholder="First Name" required>
+            </div>
+
+			<div id="last-name-container" class="form-group">
+                <input type="text" id="last-name" name="last_name" placeholder="Last Name" required>
+            </div>			
+
+			<div id="street-address-container" class="form-group">
+                <input type="text" id="street-address" name="street_address" placeholder="Street Address" required>
+            </div>
+
+            <div id="house-number-container" class="form-group">
+                <input type="text" id="house-number" name="house_number" placeholder="House Number" required>
+            </div>
+
+            <div id="city-container" class="form-group">
+                <input type="text" id="city" name="city" placeholder="City" required>
+            </div>
+
+			<div id="state-province-container" class="form-group">
+                <input type="text" id="state-province" name="state_province" placeholder="State | Province" required>
+            </div>
+
+            <div id="zip-container" class="form-group">
+                <input type="text" id="postal-zip-code" name="postal_zip_code" placeholder="Postal | Zip Code" required>
+            </div>
+
+			<div id="country-container" class="form-group">
+                <input type="text" id="country" name="country" placeholder="Country" required>
+            </div>
+    </form>
+        <!--<button class="submit-button" id="submit-button" style="left: 200px; top: 300px;">Submit</!--<button>-->
+	<!--</div>  -->
+
+</div>
+
+	<div id="Button_blue" class="Button_blue" >
+		<div id="Button_blue_ACTIVATE">
+			<svg class="Rectangle_26_d">
+				<rect id="Rectangle_26_d" rx="22" ry="22" x="0" y="0" width="310" height="45">
+				</rect>
+			</svg>
+			<div id="Continue">
+				<span>Continue to Upload</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Upload" class="Men__Button_hell">
+		<div id="Group_643_d">
+			<svg class="Rectangle_26_ea">
+				<rect id="Rectangle_26_ea" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Upload">
+				<span>Upload</span>
+			</div>
+		</div>
+	</div>
+	<div id="Buttons_AutoAudit" class="Buttons_AutoAudit">
+		<div id="Group_693">
+			<svg class="Ellipse_4">
+				<ellipse id="Ellipse_4" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<svg class="square">
+				<rect id="square" rx="2" ry="2" x="0" y="0" width="18" height="18">
+				</rect>
+			</svg>
+		</div>
+		<div id="Group_694">
+			<svg class="Ellipse_2">
+				<ellipse id="Ellipse_2" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<div id="x">
+				<svg class="Line_239" viewBox="0 0 17 17">
+					<path id="Line_239" d="M 17 0 L 0 17">
+					</path>
+				</svg>
+				<svg class="Line_240" viewBox="0 0 17 17">
+					<path id="Line_240" d="M 0 0 L 17 17">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Group_695">
+			<svg class="Ellipse_3">
+				<ellipse id="Ellipse_3" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<svg class="Line_241" viewBox="0 0 17 17">
+				<path id="Line_241" d="M 0 0 L 17 17">
+				</path>
+			</svg>
+		</div>
+	</div>
+
+	<!-- Custom Modal -->
+<div id="customModal" style="display:none; position:fixed; z-index:1; left:0; top:0; width:100%; height:100%; overflow:auto; background-color:rgb(0,0,0); background-color:rgba(0,0,0,0.4);">
+	<div style="background-color: #fefefe; margin: 15% auto; padding: 20px; border: 1px solid #888; width: 80%;">
+	  <span id="closeModal" style="color: #aaa; float: right; font-size: 28px; font-weight: bold;">&times;</span>
+	  <p id="modalText">Some text in the Modal..</p>
+	</div>
+</div>
+
+<script src="/assets/renderer.js"></script>   <!--Include close, maximize & minimize buttons-->
+
+<script>
+	function showModal(message) {
+		document.getElementById('modalText').innerText = message;
+		document.getElementById('customModal').style.display = "block";
+	}
+	
+	document.getElementById('closeModal').onclick = function() {
+		document.getElementById('customModal').style.display = "none";
+	}
+	
+	document.getElementById('Button_blue').addEventListener('click', function(event) {
+		event.preventDefault(); // Prevent form submission until checks are passed
+		const form = document.getElementById('personal-details-form');
+		const formData = new FormData(form);
+		const data = Object.fromEntries(formData.entries());
+	
+		// Check if any field is empty
+		for (const [key, value] of formData.entries()) {
+			if (!value.trim()) {
+				showModal('Please fill out all fields.');
+				return; // Exit the function if any field is empty
+			}
+		}
+	
+		fetch('/submit_personal-details', {
+			method: 'POST',
+			headers: {
+				'Content-Type': 'application/json',
+			},
+			body: JSON.stringify(data),
+		})
+		.then(response => {
+			if (!response.ok) {
+				throw new Error('Network response was not ok');
+			}
+			return response.json();
+		})
+		.then(data => {
+			// Assuming the success response includes a URL or indication to redirect
+			window.location.href = '/upload_confirmation'; // Change the browser's URL, navigating to /upload_confirmation
+		})
+		.catch((error) => {
+			console.error('Error:', error);
+			showModal('Error submitting form'); // Use showModal to display errors
+		});
+	});
+	</script>   
+</body>
+</html>

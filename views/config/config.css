@@ -1,0 +1,1867 @@
+/* Import local fonts */
+@font-face {
+	font-family: 'Source Sans 3';
+	src: url('/assets/fonts/SourceSans3-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Mokoko';
+	src: url('/assets/fonts/MokokoRg.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+.mediaViewInfo {
+	--web-view-name: Config;
+	--web-view-id: Config;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Config;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+
+#Config {
+	position: absolute;
+	width: 1920px;
+	height: 1080px;
+	background-color: rgba(240,242,248,1);
+	overflow: hidden;
+	--web-animation: fadein undefineds undefined;
+	--web-action-type: page;
+	--web-action-target: Calculate.html;
+	/* cursor: pointer; */
+	--web-view-name: Config;
+	--web-view-id: Config;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Rectangle_78 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_78 {
+	position: absolute;
+	overflow: visible;
+	width: 441px;
+	height: 1080px;
+	left: 0px;
+	top: 0px;
+}
+#Config_v {
+	left: 613px;
+	top: 187px;
+	position: absolute;
+	overflow: visible;
+	width: 577px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Group_662 {
+	position: absolute;
+	width: 11px;
+	height: 10.927px;
+	left: 593px;
+	top: 191px;
+	overflow: visible;
+}
+#Path_186 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_186 {
+	overflow: visible;
+	position: absolute;
+	width: 7.877px;
+	height: 13.755px;
+	left: 5.537px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_22 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_22 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.463px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_664 {
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	left: 58.243px;
+	top: 351.919px;
+	overflow: visible;
+}
+#Path_191 {
+	fill: rgba(9,46,204,1);
+}
+.Path_191 {
+	overflow: visible;
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	transform: translate(-58.243px, -220px) matrix(1,0,0,1,58.2432,220) rotate(180deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+#Config_ {
+	left: 26.757px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 284px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(255,255,255,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Load {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 273px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643 {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26 {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26 {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Load {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Help {
+	left: 58px;
+	top: 842px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_Imprint {
+	left: 58px;
+	top: 885px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_PrivacyPolicy {
+	left: 58px;
+	top: 928px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Logo_EAsyAnon_AutoAudit {
+	position: absolute;
+	width: 324px;
+	height: 96px;
+	left: 59px;
+	top: 63px;
+	overflow: visible;
+}
+#EAsyAnon_AutoAudit__Version_10 {
+	left: 58px;
+	top: 990px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 44px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#Btn_Calculate {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 431px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643_bc {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bd {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bd {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Calculate {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#In_order_to_calculate_the_metr {
+	left: 593px;
+	top: 278px;
+	position: absolute;
+	overflow: visible;
+	width: 645px;
+	height: 148px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Table {
+	position: absolute;
+	width: 972px;
+	height: 200.5px;
+	left: 590px;
+	top: 431px;
+	overflow: visible;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+}
+#rowinvoice {
+	position: absolute;
+	width: 971.96px;
+	height: 155.5px;
+	left: 0px;
+	top: 45px;
+	overflow: hidden;
+}
+#rowinvoice_bi {
+	position: absolute;
+	width: 1078.96px;
+	height: 51px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Divider {
+	fill: rgba(241,241,243,1);
+}
+.Divider {
+	position: absolute;
+	overflow: visible;
+	width: 1078.96px;
+	height: 1px;
+	left: 0px;
+	top: 50px;
+}
+#RowBG {
+	fill: rgba(255,255,255,1);
+}
+.RowBG {
+	position: absolute;
+	overflow: visible;
+	width: 1017.96px;
+	height: 50px;
+	left: 0px;
+	top: 0px;
+}
+#First_Name {
+	left: 16px;
+	top: 17px;
+	position: absolute;
+	overflow: visible;
+	width: 63px;
+	white-space: nowrap;
+	line-height: 100px;
+	margin-top: -43.5px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 13px;
+	color: rgba(77,79,92,1);
+}
+#rowinvoice_bm {
+	position: absolute;
+	width: 1078.96px;
+	height: 51px;
+	left: 0px;
+	top: 52px;
+	overflow: visible;
+}
+#Divider_bn {
+	fill: rgba(241,241,243,1);
+}
+.Divider_bn {
+	position: absolute;
+	overflow: visible;
+	width: 1078.96px;
+	height: 1px;
+	left: 0px;
+	top: 50px;
+}
+#RowBG_bo {
+	fill: rgba(255,255,255,1);
+}
+.RowBG_bo {
+	position: absolute;
+	overflow: visible;
+	width: 1017.96px;
+	height: 50px;
+	left: 0px;
+	top: 0px;
+}
+#Age {
+	left: 16px;
+	top: 17px;
+	position: absolute;
+	overflow: visible;
+	width: 22px;
+	white-space: nowrap;
+	line-height: 100px;
+	margin-top: -43.5px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 13px;
+	color: rgba(77,79,92,1);
+}
+#rowinvoice_bq {
+	position: absolute;
+	width: 1078.96px;
+	height: 51px;
+	left: 0px;
+	top: 104px;
+	overflow: visible;
+}
+#Divider_br {
+	fill: rgba(241,241,243,1);
+}
+.Divider_br {
+	position: absolute;
+	overflow: visible;
+	width: 1078.96px;
+	height: 1px;
+	left: 0px;
+	top: 50px;
+}
+#RowBG_bs {
+	fill: rgba(255,255,255,1);
+}
+.RowBG_bs {
+	position: absolute;
+	overflow: visible;
+	width: 1017.96px;
+	height: 50px;
+	left: 0px;
+	top: 0px;
+}
+#Diagnosis {
+	left: 16px;
+	top: 17px;
+	position: absolute;
+	overflow: visible;
+	width: 56px;
+	white-space: nowrap;
+	line-height: 100px;
+	margin-top: -43.5px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 13px;
+	color: rgba(77,79,92,1);
+}
+#Head {
+	position: absolute;
+	width: 972px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#HeadBG {
+	fill: rgba(215,217,224,1);
+}
+.HeadBG {
+	position: absolute;
+	overflow: visible;
+	width: 972px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Value {
+	left: 826.507px;
+	top: 441px;
+	position: absolute;
+	overflow: visible;
+	width: 58px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 11px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Value_bx {
+	left: 724px;
+	top: 441px;
+	position: absolute;
+	overflow: visible;
+	width: 58px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 11px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Value_by {
+	left: 1052.439px;
+	top: 441px;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 11px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Value_bz {
+	left: 1167px;
+	top: 441px;
+	position: absolute;
+	overflow: visible;
+	width: 62px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 11px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Value_b {
+	left: 1369px;
+	top: 441px;
+	position: absolute;
+	overflow: visible;
+	width: 67px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 11px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Value_ca {
+	left: 939.507px;
+	top: 441px;
+	position: absolute;
+	overflow: visible;
+	width: 57px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 11px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Upload {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 722.068px;
+	top: 487.965px;
+	overflow: visible;
+}
+#Base {
+	fill: rgba(233,234,244,1);
+	stroke: rgba(180,40,32,1);
+	stroke-width: 1.3000000715255737px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Base {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_b {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 722.068px;
+	top: 540.965px;
+	overflow: visible;
+}
+#Base_b {
+	fill: rgba(233,234,244,1);
+}
+.Base_b {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_ca {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 722.068px;
+	top: 587.965px;
+	overflow: visible;
+}
+#Base_ca {
+	fill: rgba(233,234,244,1);
+}
+.Base_ca {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cb {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 826.574px;
+	top: 487.965px;
+	overflow: visible;
+}
+#Base_cb {
+	fill: rgba(233,234,244,1);
+}
+.Base_cb {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cc {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 826.574px;
+	top: 540.965px;
+	overflow: visible;
+}
+#Base_cc {
+	fill: rgba(233,234,244,1);
+	stroke: rgba(180,40,32,1);
+	stroke-width: 1.3000000715255737px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Base_cc {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cd {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 826.574px;
+	top: 587.965px;
+	overflow: visible;
+}
+#Base_cd {
+	fill: rgba(233,234,244,1);
+}
+.Base_cd {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_ce {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 939.507px;
+	top: 487.965px;
+	overflow: visible;
+}
+#Base_cf {
+	fill: rgba(233,234,244,1);
+}
+.Base_cf {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cg {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 939.507px;
+	top: 540.965px;
+	overflow: visible;
+}
+#Base_ch {
+	fill: rgba(233,234,244,1);
+}
+.Base_ch {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_ci {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 939.507px;
+	top: 587.965px;
+	overflow: visible;
+}
+#Base_cj {
+	fill: rgba(233,234,244,1);
+	stroke: rgba(180,40,32,1);
+	stroke-width: 1.3000000715255737px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Base_cj {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_ck {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1052.439px;
+	top: 487.965px;
+	overflow: visible;
+}
+#Base_cl {
+	fill: rgba(233,234,244,1);
+}
+.Base_cl {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cm {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1052.439px;
+	top: 540.965px;
+	overflow: visible;
+}
+#Base_cn {
+	fill: rgba(233,234,244,1);
+}
+.Base_cn {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_co {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1052.439px;
+	top: 587.965px;
+	overflow: visible;
+}
+#Base_cp {
+	fill: rgba(240,242,248,1);
+	stroke: rgba(180,40,32,1);
+	stroke-width: 1.3000000715255737px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Base_cp {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Rectangle_453 {
+	fill: rgba(180,40,32,1);
+}
+.Rectangle_453 {
+	position: absolute;
+	overflow: visible;
+	width: 27px;
+	height: 6px;
+	left: 1230px;
+	top: 548px;
+}
+#Rectangle_454 {
+	fill: rgba(180,40,32,1);
+}
+.Rectangle_454 {
+	position: absolute;
+	overflow: visible;
+	width: 20px;
+	height: 6px;
+	left: 1292px;
+	top: 497px;
+}
+#Rectangle_455 {
+	fill: rgba(180,40,32,1);
+}
+.Rectangle_455 {
+	position: absolute;
+	overflow: visible;
+	width: 27px;
+	height: 6px;
+	left: 1369px;
+	top: 497px;
+}
+#Rectangle_456 {
+	fill: rgba(180,40,32,1);
+}
+.Rectangle_456 {
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 6px;
+	left: 1257px;
+	top: 600px;
+}
+#Rectangle_457 {
+	fill: rgba(180,40,32,1);
+}
+.Rectangle_457 {
+	position: absolute;
+	overflow: visible;
+	width: 55px;
+	height: 6px;
+	left: 1446px;
+	top: 548px;
+}
+#Rectangle_458 {
+	fill: rgba(180,40,32,1);
+}
+.Rectangle_458 {
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 6px;
+	left: 1473px;
+	top: 600px;
+}
+#Slider_Element_1 {
+	position: absolute;
+	width: 144px;
+	height: 12px;
+	left: 1168px;
+	top: 494px;
+	overflow: visible;
+}
+#Mask {
+	opacity: 0.26;
+	position: absolute;
+	width: 144px;
+	height: 2px;
+	left: 0px;
+	top: 5px;
+	overflow: visible;
+}
+#Light__SliderElements2_Knobs {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 99px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs {
+	fill: rgba(9,46,204,1);
+}
+.Nobs {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States {
+	fill: rgba(98,0,238,0.039);
+}
+.States {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Slider_Element_1_c {
+	position: absolute;
+	width: 144px;
+	height: 12px;
+	left: 1370px;
+	top: 494px;
+	overflow: visible;
+}
+#Mask_c {
+	opacity: 0.26;
+	position: absolute;
+	width: 144px;
+	height: 2px;
+	left: 0px;
+	top: 5px;
+	overflow: visible;
+}
+#Light__SliderElements2_Knobs_c {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 11px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs_c {
+	fill: rgba(9,46,204,1);
+}
+.Nobs_c {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_c {
+	fill: rgba(98,0,238,0.039);
+}
+.States_c {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Slider_Element_1_da {
+	position: absolute;
+	width: 144px;
+	height: 12px;
+	left: 1369px;
+	top: 545px;
+	overflow: visible;
+}
+#Mask_da {
+	opacity: 0.26;
+	position: absolute;
+	width: 144px;
+	height: 2px;
+	left: 0px;
+	top: 5px;
+	overflow: visible;
+}
+#Light__SliderElements2_Knobs_da {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 107px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs_da {
+	fill: rgba(9,46,204,1);
+}
+.Nobs_da {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_da {
+	fill: rgba(98,0,238,0.039);
+}
+.States_da {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Slider_Element_1_db {
+	position: absolute;
+	width: 144px;
+	height: 12px;
+	left: 1168px;
+	top: 545px;
+	overflow: visible;
+}
+#Mask_dc {
+	opacity: 0.26;
+	position: absolute;
+	width: 144px;
+	height: 2px;
+	left: 0px;
+	top: 5px;
+	overflow: visible;
+}
+#Light__SliderElements2_Knobs_dd {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 54px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs_de {
+	fill: rgba(9,46,204,1);
+}
+.Nobs_de {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_df {
+	fill: rgba(98,0,238,0.039);
+}
+.States_df {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Slider_Element_1_dg {
+	position: absolute;
+	width: 144px;
+	height: 12px;
+	left: 1370px;
+	top: 597px;
+	overflow: visible;
+}
+#Mask_dh {
+	opacity: 0.26;
+	position: absolute;
+	width: 144px;
+	height: 2px;
+	left: 0px;
+	top: 5px;
+	overflow: visible;
+}
+#Light__SliderElements2_Knobs_di {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 124px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs_dj {
+	fill: rgba(9,46,204,1);
+}
+.Nobs_dj {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_dk {
+	fill: rgba(98,0,238,0.039);
+}
+.States_dk {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Slider_Element_1_dl {
+	position: absolute;
+	width: 144px;
+	height: 12px;
+	left: 1169px;
+	top: 597px;
+	overflow: visible;
+}
+#Mask_dm {
+	opacity: 0.26;
+	position: absolute;
+	width: 144px;
+	height: 2px;
+	left: 0px;
+	top: 5px;
+	overflow: visible;
+}
+#Light__SliderElements2_Knobs_dn {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 95px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs_do {
+	fill: rgba(9,46,204,1);
+}
+.Nobs_do {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_dp {
+	fill: rgba(98,0,238,0.039);
+}
+.States_dp {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Button_small {
+	position: absolute;
+	width: 250px;
+	height: 45px;
+	left: 1312px;
+	/* top: 685px; */
+	top: 985px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 250px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ds {
+	fill: rgba(9,46,204,1);
+}
+.Rectangle_26_ds {
+	position: absolute;
+	overflow: visible;
+	width: 250px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Calculate_dt {
+	left: 27px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 250px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(240,242,248,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+
+#Back_Button_small {
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 1140px;
+	/* top: 685px; */
+	top: 985px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE_dv {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Path_193 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_193 {
+	overflow: visible;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Load_dx {
+	left: 42px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 113px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#arrow-left {
+	position: absolute;
+	width: 11px;
+	height: 10.513px;
+	left: 20px;
+	top: 14.484px;
+	overflow: visible;
+}
+#Line_250 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_250 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.513px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Path_195 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_195 {
+	overflow: visible;
+	position: absolute;
+	width: 7.671px;
+	height: 13.341px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#User_Pick_______________Recomm {
+	left: 607px;
+	/* top: 645px; */
+	top: 405px;
+	position: absolute;
+	overflow: visible;
+	width: 204px;
+	height: 24px;
+	line-height: 20px;
+	margin-top: -3.5px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 13px;
+	color: rgba(0,0,0,1);
+}
+#Light__SliderElements2_Knobs_d {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 679px;
+	/* top: 647px; */
+	top: 404px;
+	overflow: visible;
+}
+#Nobs_d {
+	fill: rgba(180,40,32,1);
+}
+.Nobs_d {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_d {
+	fill: rgba(98,0,238,0.039);
+}
+.States_d {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Light__SliderElements2_Knobs_ea {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 590px;
+	/* top: 647px; */
+	top: 404px;
+	overflow: visible;
+}
+#Nobs_ea {
+	fill: rgba(9,46,204,1);
+}
+.Nobs_ea {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States_ea {
+	fill: rgba(98,0,238,0.039);
+}
+.States_ea {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+
+#Btn_Upload {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 589px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_d {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ea {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ea {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Upload_eb {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_PersonalDetails {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 510px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_ed {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ee {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ee {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Personal_details {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+
+
+
+
+/*  */
+/* Styles for config form container */
+#config_form {
+	position: absolute;
+	left: 30.7%;
+	top: 40%;
+	width: 50%;
+	max-height: 400px;
+	overflow-y: auto;
+	overflow-x: hidden;
+	border: 1px solid #ddd;
+	border-radius: 5px;
+	background-color: white;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive adjustments for smaller screens */
+@media screen and (max-width: 1600px) {
+	#config_form {
+		left: 28%;
+		width: 65%;
+		max-height: 350px;
+	}
+}
+
+@media screen and (max-width: 1200px) {
+	#config_form {
+		left: 25%;
+		width: 70%;
+		max-height: 300px;
+		font-size: 12px;
+	}
+}
+
+/* Custom scrollbar styling */
+#config_form::-webkit-scrollbar {
+	width: 8px;
+}
+
+#config_form::-webkit-scrollbar-track {
+	background-color: #f1f1f1;
+	border-radius: 4px;
+}
+
+#config_form::-webkit-scrollbar-thumb {
+	background-color: #092ECC;
+	border-radius: 4px;
+}
+
+#config_form::-webkit-scrollbar-thumb:hover {
+	background-color: #0725a6;
+}
+
+/* Sticky header for better usability */
+#config_form thead {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+}
+
+/* Styles for config table */
+table {
+	width: 100%;
+	border-collapse: collapse;
+	position: relative;
+
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 14px;
+	/* color: rgba(78,79,86,1); */
+}
+th, td {
+	padding: 6px;
+	text-align: center;  /* spacing between rows */
+}
+
+th:first-child,
+td:first-child {
+	text-align: left; /* Left-align first column */
+}
+
+th {
+	background-color: #D7D9E0;
+}
+
+td {
+	background-color: #ffffff;
+}
+
+/* Style for disabled checkboxes */
+/* Remove the default appearance of the checkbox */
+input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;  /* For Safari */
+    -moz-appearance: none;     /* For Firefox */
+    width: 12px;               /* Set the width of the checkbox */
+    height: 12px;              /* Set the height of the checkbox */
+    background-color: white;
+    border: 1px solid #092ECC; /* Set the border color */
+    /* display: flex; */
+    /* justify-content: center;   Center horizontally */
+    align-items: center;     /* Center vertically */
+    /* cursor: not-allowed;       Show a "disabled" cursor */
+    border-radius: 4px;       /* Optional: rounded corners */
+	/* text-align: center; */
+	/* vertical-align: middle; */
+}
+
+/* Style the checked tick */
+input[type="checkbox"]:checked::before {
+    content: "";              /* Add the tick */
+    font-size: 10px;           /* Adjust font size */
+    color: white;              /* Tick color */
+}
+
+/* Style the checked checkbox background */
+input[type="checkbox"]:checked {
+    background-color: #092ECC; /* Blue background for checked state */
+    border-color: #092ECC;     /* Optional: border matching background */
+}
+
+
+.slider-container {
+	display: flex;
+	align-items: center;
+	justify-content: center; /* Center-align sliders */
+}
+.slider {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 100%;
+	height: 2px; /* Reduced thickness */
+	background: #092dcc3f; /* Slider bar color */
+	outline: none; /* Remove dark outline */
+	opacity: 1;
+	transition: opacity .2s;
+}
+.slider::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background: #092ECC; /* Thumb color */
+	/* cursor: pointer; */
+}
+.slider::-moz-range-thumb {
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	background: #092ECC; /* Thumb color */
+	/* cursor: pointer; */
+}
+.checkbox-container {
+	display: flex;
+	justify-content: center; /* Center-align checkboxes */
+}
+.submit-button {
+	margin-top: 20px;
+	padding: 10px 20px;
+	background-color: #4CAF50;
+	color: white;
+	text-align: center;
+	cursor: pointer;
+}
+
+
+
+
+#Buttons_AutoAudit {
+	position: absolute;
+	width: 171px;
+	height: 43px;
+	left: 1654px;
+	top: 82px;
+	overflow: visible;
+}
+#Group_693 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 64px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_4 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_4 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#square {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.square {
+	position: absolute;
+	overflow: visible;
+	width: 20px;
+	height: 20px;
+	left: 13px;
+	top: 13px;
+}
+#Group_694 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 128px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_2 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_2 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#x {
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	left: 13px;
+	top: 13px;
+	overflow: visible;
+}
+#Line_239 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_239 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_240 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_240 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_695 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_3 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_3 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#Line_241 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_241 {
+	overflow: visible;
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	transform: translate(-1562px, -82px) matrix(1,0,0,1,1574.9999,95) rotate(135deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}

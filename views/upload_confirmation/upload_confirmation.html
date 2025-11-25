@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload 1</title>
+<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="/views/upload_confirmation/upload_confirmation.css"/>
+<script id="applicationScript" type="text/javascript" src="/views/upload_confirmation/upload_confirmation.js"></script>
+<script id="navigator" type="text/javascript" src="{{ url_for('static', filename='navigator.js') }}"></script>
+<script id="version-loader" type="text/javascript" src="{{ url_for('static', filename='version-loader.js') }}"></script>
+
+</head>
+<body>
+<div id="loadingModal" style="
+    display:none; 
+    position:fixed; 
+    top:0; left:0; width:100%; height:100%;
+    background:rgba(0,0,0,0.5); 
+    color:white; font-size:1.5rem; 
+    text-align:center; padding-top:20%;
+    z-index:9999;">
+    🔄 Please wait, calculation in progress...
+</div>
+<div id="Upload_1">
+	<svg class="Rectangle_78">
+		<rect id="Rectangle_78" rx="0" ry="0" x="0" y="0" width="441" height="1080">
+		</rect>
+	</svg>
+	<div id="Upload">
+		<span>Upload</span>
+	</div>
+
+	<div id="Group_662">
+		<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+			<g id="Group_662" data-name="Group 662" transform="translate(-697 -229.122)">
+				<path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				<line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+			</g>
+		</svg>
+	</div>
+
+	
+	<div id="Btn_Help" onclick="application.goToHelp(event)">
+		<span>Help</span>
+	</div>
+	<div id="Btn_Imprint" onclick="application.goToImprint(event)">
+		<span>Imprint</span>
+	</div>
+	<div id="Btn_PrivacyPolicy" onclick="application.goToPrivacyPolicy(event)">
+		<span>Privacy Policy</span>
+	</div>
+	<img id="Logo_EAsyAnon_AutoAudit" src="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }}" srcset="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }} 1x, {{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit@2x.png') }} 2x">
+		
+	<div id="EAsyAnon_AutoAudit__Version_10">
+		<span>EAsyAnon AutoAudit <br/>Version: 1.0</span>
+	</div>
+	<div id="Btn_Load" class="Men__Button_hell" onclick="application.goToLoad(event)">
+		<div id="Group_643">
+			<svg class="Rectangle_26">
+				<rect id="Rectangle_26" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Load">
+				<span>Load</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Config" class="Men__Button_hell" onclick="application.goToConfig(event)">
+		<div id="Group_643_">
+			<svg class="Rectangle_26_">
+				<rect id="Rectangle_26_" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Config">
+				<span>Config</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Calculate" class="Men__Button_hell" onclick="application.goToCalculate(event)">
+		<div id="Group_643_bc">
+			<svg class="Rectangle_26_bd">
+				<rect id="Rectangle_26_bd" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Calculate">
+				<span>Calculate</span>
+			</div>
+		</div>
+	</div>
+	<div id="In_order_to_obtain_a_comprehen">
+		<span>In order to obtain a comprehensive evaluation of the quality the anonymisation, <br/>it is possible to send the dataset for evaluation to a crowd-sourced peer review, where experts manually evaluate your dataset further. For this, some target criteria have to be fulfilled.<br/><br/>You will find the link to the crowd-sourced peer review at the end of the AutoAudit process.</span>
+	</div>
+	<div id="Submit_Agreements">
+		<span>Submit Agreements</span>
+	</div>
+	<div id="I_have_read_and_agree_to_the_a">
+		<span>I have read and agree to the </span>
+		<span href="#" onclick="generatePDF()" style="color:rgba(0,0,0,1);text-decoration:underline; cursor: pointer;">agreements</span>
+		<span>.</span>
+	</div>
+
+	<form id="agreement_cb_Form" action="/submit_upload" method="post">
+		<label class="agreement_cb-class">
+			<input type="checkbox" name="agreement_cb" id="agreement_cb"/>
+			<span class="checkmark"></span>
+		</label>
+	</form>
+
+	<div id="Button_small" class="Button_small" onclick="submitUpload()">
+		<div id="Button_blue_ACTIVATE">
+			<svg class="Rectangle_26_bq">
+				<rect id="Rectangle_26_bq" rx="22" ry="22" x="0" y="0" width="250" height="45">
+				</rect>
+			</svg>
+			<div id="Next">
+				<span>Start Upload</span>
+			</div>
+		</div>
+	</div>
+	<div id="Back_Button_small" class="Back_Button_small" onclick="application.goToPersonalDetails(event)">
+		<div id="Button_blue_ACTIVATE_bt">
+			<svg class="Path_193" viewBox="0 0 154 45">
+				<path id="Path_193" d="M 22 0 L 132 0 C 144.1502685546875 0 154 9.849735260009766 154 22 L 154 23 C 154 35.15026473999023 144.1502685546875 45 132 45 L 22 45 C 9.849735260009766 45 0 35.15026473999023 0 23 L 0 22 C 0 9.849735260009766 9.849735260009766 0 22 0 Z">
+				</path>
+			</svg>
+			<div id="Calculate_bv">
+				<span>Back</span>
+			</div>
+		</div>
+
+		<div id="arrow-left">
+			<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+				<g id="Group_662" data-name="Group 662" transform="translate(710 242.877) rotate(180)">
+				  <path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				</g>
+			  </svg>
+			  
+		</div>
+		
+	</div>
+	<svg class="Line_1" viewBox="0 0 969.5 1">
+		<path id="Line_1" d="M 0 0 L 969.5 0">
+		</path>
+	</svg>
+	<svg class="Rectangle_507">
+		<rect id="Rectangle_507" rx="33" ry="33" x="0" y="0" width="459" height="229">
+		</rect>
+	</svg>
+	<svg class="Rectangle_509">
+		<rect id="Rectangle_509" rx="33" ry="33" x="0" y="0" width="459" height="229">
+		</rect>
+	</svg>
+	<div id="Auto_Audit_Passed">
+		<span>Auto Audit Passed</span>
+	</div>
+	<div id="Conventional_Metrics">
+		<span>Conventional Metrics</span>
+	</div>
+	<div id="Extended_Metrics">
+		<span>Extended Metrics</span>
+	</div>
+	<div id="Overall">
+		<span>Overall</span>
+	</div>
+	<div id="Data_Base_Subject_Area">
+		<span>Dataset Domain</span>
+	</div>
+	
+	<form id="checkboxForm" action="/submit_upload" method="post">
+	<div class="checkbox-container" id="healthcare-container">
+		<input type="checkbox" id="healthcare" name="healthcare" disabled {% if dataset_domain == 'healthcare' %}checked{% endif %}>
+		<label for="healthcare"></label>
+		<span class="checkbox-label">Healthcare</span>
+	</div>
+	<div class="checkbox-container" id="finance-container">
+		<input type="checkbox" id="finance" name="finance" disabled {% if dataset_domain == 'finance' %}checked{% endif %}>
+		<label for="finance"></label>
+		<span class="checkbox-label">Finance</span>
+	</div>
+	<div class="checkbox-container" id="education-container">
+		<input type="checkbox" id="education" name="education" disabled {% if dataset_domain == 'education' %}checked{% endif %}>
+		<label for="education"></label>
+		<span class="checkbox-label">Education</span>
+	</div>
+	<div class="checkbox-container" id="ecommerce-container">
+		<input type="checkbox" id="ecommerce" name="ecommerce" disabled {% if dataset_domain == 'ecommerce' %}checked{% endif %}>
+		<label for="ecommerce"></label>
+		<span class="checkbox-label">E-Commerce</span>
+	</div>
+	<div class="checkbox-container" id="socialmedia-container">
+		<input type="checkbox" id="socialmedia" name="socialmedia" disabled {% if dataset_domain == 'social' %}checked{% endif %}>
+		<label for="socialmedia"></label>
+		<span class="checkbox-label">Social Media</span>
+	</div>
+	<div class="checkbox-container" id="other-container">
+		<input type="checkbox" id="other" name="other" disabled {% if dataset_domain == 'other' %}checked{% endif %}>
+		<label for="other"></label>
+		<span class="checkbox-label">Other</span>
+	</div>
+	</form>
+
+
+
+	<div id="Upload_cs">
+		<svg class="Base_ct" viewBox="0 0 24.891 24.891">
+			<path id="Base_ct" d="M 4.1484375 0 L 20.7421875 0 C 23.03330612182617 0 24.890625 1.857318639755249 24.890625 4.1484375 L 24.890625 20.7421875 C 24.890625 23.03330612182617 23.03330612182617 24.890625 20.7421875 24.890625 L 4.1484375 24.890625 C 1.857318639755249 24.890625 0 23.03330612182617 0 20.7421875 L 0 4.1484375 C 0 1.857318639755249 1.857318639755249 0 4.1484375 0 Z">
+			</path>
+		</svg>
+	</div>
+	<div id="Upload_cu">
+		<svg class="Base_cv" viewBox="0 0 24.891 24.891">
+			<path id="Base_cv" d="M 4.1484375 0 L 20.7421875 0 C 23.03330612182617 0 24.890625 1.857318639755249 24.890625 4.1484375 L 24.890625 20.7421875 C 24.890625 23.03330612182617 23.03330612182617 24.890625 20.7421875 24.890625 L 4.1484375 24.890625 C 1.857318639755249 24.890625 0 23.03330612182617 0 20.7421875 L 0 4.1484375 C 0 1.857318639755249 1.857318639755249 0 4.1484375 0 Z" fill="{{ 'rgba(117,178,166,1)' if ampel_color == 1 else 'rgba(221, 186, 7, 1)' }}">
+			</path>
+		</svg>
+	</div>
+	<div id="Upload_cw">
+		<svg class="Base_cx" viewBox="0 0 24.891 24.891">
+			<path id="Base_cx" d="M 4.1484375 0 L 20.7421875 0 C 23.03330612182617 0 24.890625 1.857318639755249 24.890625 4.1484375 L 24.890625 20.7421875 C 24.890625 23.03330612182617 23.03330612182617 24.890625 20.7421875 24.890625 L 4.1484375 24.890625 C 1.857318639755249 24.890625 0 23.03330612182617 0 20.7421875 L 0 4.1484375 C 0 1.857318639755249 1.857318639755249 0 4.1484375 0 Z" fill="{{ 'rgba(117,178,166,1)' if ampel_color == 1 else 'rgba(221, 186, 7, 1)' }}">
+			</path>
+		</svg>
+	</div>
+	
+	<div id="Group_712">
+		<svg class="Path_191" viewBox="0 -0.081 382.757 45.081">
+			<path id="Path_191" d="M 0 0 L 363.0104675292969 -0.0810546875 C 374.2945556640625 -0.0810546875 382.7568359375 10.6159782409668 382.7568359375 22.15478515625 C 382.7568359375 35.46879196166992 373.8661193847656 44.8494873046875 360.8460083007812 44.8494873046875 L 0 45 L 0 0 Z">
+			</path>
+		</svg>
+		<div id="Upload_de">
+			<span>Upload</span>
+		</div>
+	</div>
+	<div id="Btn_PersonalDetails" class="Men__Button_hell" onclick="application.goToPersonalDetails(event)" >
+		<div id="Group_643_dg">
+			<svg class="Rectangle_26_dh">
+				<rect id="Rectangle_26_dh" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Personal_details">
+				<span>Personal details</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="Buttons_AutoAudit" class="Buttons_AutoAudit">
+	<div id="Group_693">
+		<svg class="Ellipse_4">
+			<ellipse id="Ellipse_4" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+			</ellipse>
+		</svg>
+		<svg class="square">
+			<rect id="square" rx="2" ry="2" x="0" y="0" width="18" height="18">
+			</rect>
+		</svg>
+	</div>
+	<div id="Group_694">
+		<svg class="Ellipse_2">
+			<ellipse id="Ellipse_2" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+			</ellipse>
+		</svg>
+		<div id="x">
+			<svg class="Line_239" viewBox="0 0 17 17">
+				<path id="Line_239" d="M 17 0 L 0 17">
+				</path>
+			</svg>
+			<svg class="Line_240" viewBox="0 0 17 17">
+				<path id="Line_240" d="M 0 0 L 17 17">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div id="Group_695">
+		<svg class="Ellipse_3">
+			<ellipse id="Ellipse_3" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+			</ellipse>
+		</svg>
+		<svg class="Line_241" viewBox="0 0 17 17">
+			<path id="Line_241" d="M 0 0 L 17 17">
+			</path>
+		</svg>
+	</div>
+</div>
+<script src="/assets/renderer.js"></script>
+<script>
+	function generatePDF() {
+		fetch('/generate_agreement')
+		.then(response => {
+			if (!response.ok) {
+				throw new Error('Failed to generate agreement');
+			}
+			// Extract filename from Content-Disposition header if available
+			const contentDisposition = response.headers.get('Content-Disposition');
+			let filename = 'agreement.pdf';
+			if (contentDisposition) {
+				const filenameMatch = contentDisposition.match(/filename="(.+)"/);
+				if (filenameMatch) {
+					filename = filenameMatch[1];
+				}
+			}
+			return response.blob().then(blob => ({ blob, filename }));
+		})
+		.then(({ blob, filename }) => {
+			const url = window.URL.createObjectURL(blob);
+			const a = document.createElement('a');
+			a.href = url;
+			a.download = filename;
+			document.body.appendChild(a);
+			a.click();
+			a.remove();
+			window.URL.revokeObjectURL(url);
+		})
+		.catch(error => {
+			console.error('Error generating agreement:', error);
+			alert('Error generating agreement. Please try again.');
+		});
+	}
+</script>
+</body>
+</html>

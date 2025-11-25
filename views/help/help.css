@@ -1,0 +1,622 @@
+/* Import local fonts */
+@font-face {
+	font-family: 'Source Sans 3';
+	src: url('/assets/fonts/SourceSans3-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Mokoko';
+	src: url('/assets/fonts/MokokoRg.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+.mediaViewInfo {
+	--web-view-name: Help;
+	--web-view-id: Help;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Help;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#Help {
+	position: absolute;
+	width: 1920px;
+	height: 1080px;
+	background-color: rgba(240,242,248,1);
+	overflow: hidden;
+	--web-view-name: Help;
+	--web-view-id: Help;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Rectangle_78 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_78 {
+	position: absolute;
+	overflow: visible;
+	width: 441px;
+	height: 1080px;
+	left: 0px;
+	top: 0px;
+}
+#Group_662 {
+	position: absolute;
+	width: 11px;
+	height: 10.927px;
+	left: 593px;
+	top: 194.037px;
+	overflow: visible;
+}
+#Path_186 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_186 {
+	overflow: visible;
+	position: absolute;
+	width: 7.877px;
+	height: 13.755px;
+	left: 5.537px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_22 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_22 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.463px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Help_x {
+	left: 58px;
+	top: 842px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 0.2px;
+}
+#Btn_Imprint {
+	left: 58px;
+	top: 885px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_PrivacyPolicy {
+	left: 58px;
+	top: 928px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Logo_EAsyAnon_AutoAudit {
+	position: absolute;
+	width: 324px;
+	height: 96px;
+	left: 59px;
+	top: 63px;
+	overflow: visible;
+}
+#EAsyAnon_AutoAudit__Version_10 {
+	left: 58px;
+	top: 990px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 44px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#Btn_Load {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 273px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643 {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26 {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26 {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Load {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Config {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 352px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_ {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Config {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Calculate {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 431px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_bb {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bc {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bc {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Calculate {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Help_text_content {
+	left: 593px;
+	top: 283px;
+	position: absolute;
+	overflow: visible;
+	width: 970px;
+	height: 797px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Help_bf {
+	left: 613px;
+	top: 187px;
+	position: absolute;
+	overflow: visible;
+	width: 577px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Group_718 {
+	position: absolute;
+	width: 11px;
+	height: 10.927px;
+	left: 593px;
+	top: 194.037px;
+	overflow: visible;
+}
+#Path_186_bh {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_186_bh {
+	overflow: visible;
+	position: absolute;
+	width: 7.877px;
+	height: 13.755px;
+	left: 5.537px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_22_bi {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_22_bi {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.463px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Btn_Upload {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 589px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_bk {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bl {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bl {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Upload {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_PersonalDetails {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 510px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_bo {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bp {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bp {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Personal_details {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+
+
+#Buttons_AutoAudit {
+	position: absolute;
+	width: 171px;
+	height: 43px;
+	left: 1654px;
+	top: 82px;
+	overflow: visible;
+}
+#Group_693 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 64px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_4 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_4 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#square {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.square {
+	position: absolute;
+	overflow: visible;
+	width: 20px;
+	height: 20px;
+	left: 13px;
+	top: 13px;
+}
+#Group_694 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 128px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_2 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_2 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#x {
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	left: 13px;
+	top: 13px;
+	overflow: visible;
+}
+#Line_239 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_239 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_240 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_240 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_695 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_3 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_3 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#Line_241 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_241 {
+	overflow: visible;
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	transform: translate(-1562px, -82px) matrix(1,0,0,1,1574.9999,95) rotate(135deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}

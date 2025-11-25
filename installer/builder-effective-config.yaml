@@ -1,0 +1,86 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.autoaudit.app
+productName: AutoAudit
+files:
+  - filter:
+      - main.js
+      - package.json
+      - app.py
+      - wsgi.py
+      - requirements/**/*
+      - assets/**/*
+      - views/**/*
+      - '!node_modules/**/*'
+      - '!dist/**/*'
+      - '!build/**/*'
+      - '!.git/**/*'
+      - '!python-dist/**/*'
+      - '!__pycache__/**/*'
+      - '!*.pyc'
+      - '!.env'
+      - '!venv/**/*'
+extraResources:
+  - from: python-dist
+    to: python
+    filter:
+      - '**/*'
+  - from: app.py
+    to: app.py
+  - from: wsgi.py
+    to: wsgi.py
+  - from: requirements
+    to: requirements
+    filter:
+      - '**/*'
+  - from: assets
+    to: assets
+    filter:
+      - '**/*'
+  - from: views
+    to: views
+    filter:
+      - '**/*'
+asarUnpack:
+  - python/**
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: assets/easyanon.ico
+  artifactName: ${productName}-setup-${version}.exe
+  forceCodeSigning: false
+mac:
+  target:
+    - target: dmg
+      arch:
+        - x64
+        - arm64
+  icon: assets/easyanon.ico
+  category: public.app-category.productivity
+linux:
+  target:
+    - target: AppImage
+      arch:
+        - x64
+  icon: assets/easyanon.ico
+  category: Utility
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  installerIcon: assets/easyanon.ico
+  uninstallerIcon: assets/easyanon.ico
+  artifactName: ${productName}-setup-${version}.exe
+dmg:
+  contents:
+    - x: 130
+      'y': 220
+    - x: 410
+      'y': 220
+      type: link
+      path: /Applications
+electronVersion: 25.9.8

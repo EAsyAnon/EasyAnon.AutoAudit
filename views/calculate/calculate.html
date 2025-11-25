@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculate</title>
+<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="/views/calculate/calculate.css"/>
+<script id="applicationScript" type="text/javascript" src="/views/calculate/calculate.js"></script>
+<script id="navigator" type="text/javascript" src="{{ url_for('static', filename='navigator.js') }}"></script>
+<script id="version-loader" type="text/javascript" src="{{ url_for('static', filename='version-loader.js') }}"></script>
+</head>
+<body>
+<div id="Calculate">
+	<svg class="Rectangle_485">
+		<rect id="Rectangle_485" rx="33" ry="33" x="0" y="0" width="969" height="691">
+		</rect>
+	</svg>
+	<svg class="Rectangle_78">
+		<rect id="Rectangle_78" rx="0" ry="0" x="0" y="0" width="441" height="1876">
+		</rect>
+	</svg>
+	<div id="Calculate_q">
+		<span>Calculate</span>
+	</div>
+
+	<div id="Group_662">
+		<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+			<g id="Group_662" data-name="Group 662" transform="translate(-697 -229.122)">
+				<path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				<line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+			</g>
+		</svg>
+	</div>
+
+	<div id="Group_664">
+		<svg class="Path_191" viewBox="0 -0.081 382.757 45.081">
+			<path id="Path_191" d="M 0 0 L 363.0104675292969 -0.0810546875 C 374.2945556640625 -0.0810546875 382.7568359375 10.6159782409668 382.7568359375 22.15478515625 C 382.7568359375 35.46879196166992 373.8661193847656 44.8494873046875 360.8460083007812 44.8494873046875 L 0 45 L 0 0 Z">
+			</path>
+		</svg>
+		<div id="Calculate_w">
+			<span>Calculate</span>
+		</div>
+	</div>
+	<div id="Btn_Help" onclick="application.goToHelp(event)">
+		<span>Help</span>
+	</div>
+	<div id="Btn_Imprint" onclick="application.goToImprint(event)" >
+		<span>Imprint</span>
+	</div>
+	<div id="Btn_PrivacyPolicy" onclick="application.goToPrivacyPolicy(event)" >
+		<span>Privacy Policy</span>
+	</div>
+	<img id="Logo_EAsyAnon_AutoAudit" src="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }}" srcset="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }} 1x, {{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit@2x.png') }} 2x">
+		
+	<div id="EAsyAnon_AutoAudit__Version_10">
+		<span>EAsyAnon AutoAudit <br/>Version: 1.0</span>
+	</div>
+	<div id="Btn_Load" onclick="application.goToLoad(event)" class="Men__Button_hell">
+		<div id="Group_643">
+			<svg class="Rectangle_26">
+				<rect id="Rectangle_26" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Load">
+				<span>Load</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Upload" class="Men__Button_hell">
+		<div id="Group_643_">
+			<svg class="Rectangle_26_">
+				<rect id="Rectangle_26_" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Upload">
+				<span>Upload</span>
+			</div>
+		</div>
+	</div>
+	<!-- <div id="Btn_Upload" onclick="application.goToUpload(event)" class="Men__Button_hell">
+		<div id="Group_643_">
+			<svg class="Rectangle_26_">
+				<rect id="Rectangle_26_" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Upload">
+				<span>Upload</span>
+			</div>
+		</div>
+	</div> -->
+	<div id="Btn_Config" onclick="application.goToConfig(event)" class="Men__Button_hell">
+		<div id="Group_643_bb">
+			<svg class="Rectangle_26_bc">
+				<rect id="Rectangle_26_bc" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Config">
+				<span>Config</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_PersonalDetails" onclick="application.goToPersonalDetails(event)" class="Men__Button_hell">
+		<div id="Group_643_ed">
+			<svg class="Rectangle_26_ee">
+				<rect id="Rectangle_26_ee" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Personal_details">
+				<span>Personal details</span>
+			</div>
+		</div>
+	</div>
+	<div id="Dataset_Overview">
+		<span>Dataset Overview</span>
+	</div>
+	<div id="Buttons_AutoAudit" class="Buttons_AutoAudit">
+		<div id="Group_693">
+			<svg class="Ellipse_4">
+				<ellipse id="Ellipse_4" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<svg class="square">
+				<rect id="square" rx="2" ry="2" x="0" y="0" width="18" height="18">
+				</rect>
+			</svg>
+		</div>
+		<div id="Group_694">
+			<svg class="Ellipse_2">
+				<ellipse id="Ellipse_2" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<div id="x">
+				<svg class="Line_239" viewBox="0 0 17 17">
+					<path id="Line_239" d="M 17 0 L 0 17">
+					</path>
+				</svg>
+				<svg class="Line_240" viewBox="0 0 17 17">
+					<path id="Line_240" d="M 0 0 L 17 17">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Group_695">
+			<svg class="Ellipse_3">
+				<ellipse id="Ellipse_3" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<svg class="Line_241" viewBox="0 0 17 17">
+				<path id="Line_241" d="M 0 0 L 17 17">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<svg class="Divider">
+		<rect id="Divider" rx="0" ry="0" x="0" y="0" width="1078.96" height="1">
+		</rect>
+	</svg>
+	<div id="Group_696">
+		<div id="Head">
+			<svg class="HeadBG" viewBox="0 0 906 45">
+				<path id="HeadBG" d="M 0 0 L 906 0 L 906 45 L 0 45 L 0 0 Z">
+				</path>
+			</svg>
+		</div>
+		<div id="Value">
+			<span>L-diversity</span>
+		</div>
+		<div id="Value_bw">
+			<span>k-anonymity</span>
+		</div>
+		<div id="Value_bx">
+			<span>Uniquness</span>
+		</div>
+		<div id="Value_by">
+			<span>Uniformity</span>
+		</div>
+		<div id="Value_bz">
+			<span>Correlation</span>
+		</div>
+		<div id="Value_b">
+			<span>T-closeness</span>
+		</div>
+	</div>
+	<div id="Group_706">
+		
+		<div id="Group_705">
+			{{ stat_table|safe }}
+		</div>
+
+		<div id="Stat_table">
+			<table>
+					<tbody>
+						{% for row in stat_data %}
+						<tr>
+							{% for item in row %}
+							<!-- The first item in each row is now the metric from first_column_values -->
+							<td style="width: 500px;">{{ item }}</td>
+							{% endfor %}
+						</tr>
+						{% endfor %}
+					</tbody>
+			</table>
+		</div>
+
+
+
+
+
+	</div>
+	<!--
+	<img id="Bildschirmfoto_2024-03-14_um_1" src="{{ url_for('static', filename='img/Bildschirmfoto_2024-03-14_um_1.png') }}" srcset="{{ url_for('static', filename='img/Bildschirmfoto_2024-03-14_um_1.png') }} 1x, {{ url_for('static', filename='img/Bildschirmfoto_2024-03-14_um_1@2x.png') }} 2x">
+	-->	
+	<!--
+	<div id="summary_table">
+	{{ summary_table|safe }}
+	</div>
+	-->	
+	
+	<div id="summary_table" class="table-container">
+			<div class="scrollable" id="tableScroll">
+				{{ table | safe }}
+			</div>
+			<div class="vertical-slider" id="verticalSlider"></div>
+			<div class="horizontal-slider" id="horizontalSlider"></div>
+	</div>
+	
+	
+	<div onclick="handleUploadButtonClick(event)" id="Button_small" class="Button_small">
+		<div id="Button_blue_ACTIVATE">
+			<svg class="Rectangle_26_dt">
+				<rect id="Rectangle_26_dt" rx="22" ry="22" x="0" y="0" width="250" height="45">
+				</rect>
+			</svg>
+			<div id="Upload_du">
+				<span>Upload to CrowdAudit</span>
+			</div>
+		</div>
+	</div>
+	<div onclick="application.goToConfig(event)" id="Back_Button_small" class="Back_Button_small">
+		<div id="Button_blue_ACTIVATE_dw">
+			<svg class="Path_193" viewBox="0 0 154 45">
+				<path id="Path_193" d="M 22 0 L 132 0 C 144.1502685546875 0 154 9.849735260009766 154 22 L 154 23 C 154 35.15026473999023 144.1502685546875 45 132 45 L 22 45 C 9.849735260009766 45 0 35.15026473999023 0 23 L 0 22 C 0 9.849735260009766 9.849735260009766 0 22 0 Z">
+				</path>
+			</svg>
+			<div id="Config_dy">
+				<span>Back</span>
+			</div>
+		</div>
+		<!--
+		<div id="arrow-left">
+			<svg class="Line_250" viewBox="0 0 11 2">
+				<path id="Line_250" d="M 11 0 L 0 0">
+				</path>
+			</svg>
+			<svg class="Path_195" viewBox="5 5 5.256 10.513">
+				<path id="Path_195" d="M 10.25627136230469 15.51254272460938 L 5 10.25627136230469 L 10.25627136230469 5">
+				</path>
+			</svg>
+		</div>
+		-->
+
+		<div id="arrow-left">
+			<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+				<g id="Group_662" data-name="Group 662" transform="translate(710 242.877) rotate(180)">
+				  <path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				</g>
+			  </svg>
+			  
+		</div>
+	</div>
+	<svg class="Rectangle_507">
+		<rect id="Rectangle_507" rx="33" ry="33" x="0" y="0" width="459" height="229">
+		</rect>
+	</svg>
+	<svg class="Rectangle_510">
+		<rect id="Rectangle_510" rx="33" ry="33" x="0" y="0" width="969" height="137">
+		</rect>
+	</svg>
+	<svg class="Rectangle_509">
+		<rect id="Rectangle_509" rx="33" ry="33" x="0" y="0" width="459" height="229">
+		</rect>
+	</svg>
+	<div id="Conventional_Metrics">
+		<span>Conventional Metrics</span>
+	</div>
+	<div id="Overall_Risk">
+		<span>Overall Risk</span>
+	</div>
+	<div id="k-anonymity">
+		<span>k-anonymity</span>
+	</div>
+	<div id="l-diversity">
+		<span>l-diversity</span>
+	</div>
+	<div id="t-closeness">
+		<span>t-closeness</span>
+	</div>
+	<div id="Extended_Metrics">
+		<span>Extended Metrics</span>
+	</div>
+	<div id="uniqueness">
+		<span>uniqueness</span>
+	</div>
+	<div id="uniformity">
+		<span>uniformity</span>
+	</div>
+	<div id="correlation_">
+		<span>correlation</span><br/>
+	</div>
+	<!--
+	<div id="Slider_Element_2" class="Slider_Element_2">
+		<img id="Gruppe_maskieren_1" src="{{ url_for('static', filename='img/Gruppe_maskieren_1.png') }}" srcset="{{ url_for('static', filename='img/Gruppe_maskieren_1.png') }} 1x, {{ url_for('static', filename='img/Gruppe_maskieren_1@2x.png') }} 2x">
+			
+		</svg>
+		<div id="Light__SliderElements2_Knobs">
+			<svg class="Nobs">
+				<ellipse id="Nobs" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States">
+				<ellipse id="States" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+		<div id="Gruppe_714">
+			<svg class="Track">
+				<rect id="Track" rx="1" ry="1" x="0" y="0" width="79.252" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks">
+				<div id="Group" class="">
+					<svg class="Tick">
+						<ellipse id="Tick" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_eo" class="">
+					<svg class="Tick_ep">
+						<ellipse id="Tick_ep" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+	</div>
+	-->
+	<svg class="Line_251" viewBox="0 0 906 1">
+		<path id="Line_251" d="M 0 0 L 906 0">
+		</path>
+	</svg>
+	
+	<div id="Slider_horizontal" class="Slider_horizontal">		<!-- l-slider -->
+		<div id="Gruppe_714_es">
+			<svg class="Track_et">
+				<rect id="Track_et" rx="1" ry="1" x="0" y="0" width="94.196" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_eu">
+				<div id="Group_ev" class="">
+					<svg class="Tick_ew">
+						<ellipse id="Tick_ew" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_ex" class="">
+					<svg class="Tick_ey">
+						<ellipse id="Tick_ey" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_ez">
+			<svg class="Track_e">
+				<rect id="Track_e" rx="1" ry="1" x="0" y="0" width="46.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_e">
+				<div id="Group_e" class="">
+					<svg class="Tick_e">
+						<ellipse id="Tick_e" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_e">
+			<svg class="Nobs_e">
+				<ellipse id="Nobs_e" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_e">
+				<ellipse id="States_e" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>	
+	<div class="slider-container">  <!--l : Added by Whole -->
+        <div class="slider" id="slider-l">
+            <div class="track_kl"></div>
+            <div class="thumb" id="thumb-l"></div>
+        </div>
+    </div>
+
+	<div id="Slider_horizontal_e" class="Slider_horizontal"> 		<!-- k-slider -->
+		<div id="Gruppe_714_e">
+			<svg class="Track_fa">
+				<rect id="Track_fa" rx="1" ry="1" x="0" y="0" width="94.196" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_fa">
+				<div id="Group_fb" class="">
+					<svg class="Tick_fc">
+						<ellipse id="Tick_fc" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_fd" class="">
+					<svg class="Tick_fe">
+						<ellipse id="Tick_fe" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_ff">
+			<svg class="Track_fg">
+				<rect id="Track_fg" rx="1" ry="1" x="0" y="0" width="46.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_fh">
+				<div id="Group_fi" class="">
+					<svg class="Tick_fj">
+						<ellipse id="Tick_fj" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_fk">
+			<svg class="Nobs_fl">
+				<ellipse id="Nobs_fl" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_fm">
+				<ellipse id="States_fm" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div class="slider-container">  <!--k : -->
+        <div class="slider" id="slider-k">
+            <div class="track_kl"></div>
+            <div class="thumb" id="thumb-k"></div>
+        </div>
+    </div>
+
+	<div id="Slider_horizontal_fn" class="Slider_horizontal">		<!--combined conventional vertical slider-->
+		<div id="Gruppe_714_fo">
+			<svg class="Track_fp">
+				<rect id="Track_fp" rx="1" ry="1" x="0" y="0" width="51.262" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_fq">
+				<div id="Group_fr" class="">
+					<svg class="Tick_fs">
+						<ellipse id="Tick_fs" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_ft">
+			<svg class="Track_fu">
+				<rect id="Track_fu" rx="1" ry="1" x="0" y="0" width="51.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_fv">
+				<div id="Group_fw" class="">
+					<svg class="Tick_fx">
+						<ellipse id="Tick_fx" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_fy">
+			<svg class="Nobs_fz">
+				<ellipse id="Nobs_fz" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_f">
+				<ellipse id="States_f" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div id="Slider_horizontal_f" class="Slider_horizontal">	  	<!--t-slider-->
+		<div id="Gruppe_714_f">
+			<svg class="Track_f">
+				<rect id="Track_f" rx="1" ry="1" x="0" y="0" width="94.196" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_f">
+				<div id="Group_f" class="">
+					<svg class="Tick_f">
+						<ellipse id="Tick_f" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_ga" class="">
+					<svg class="Tick_ga">
+						<ellipse id="Tick_ga" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_ga">
+			<svg class="Track_ga">
+				<rect id="Track_ga" rx="1" ry="1" x="0" y="0" width="46.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_gb">
+				<div id="Group_gc" class="">
+					<svg class="Tick_gd">
+						<ellipse id="Tick_gd" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_ge">
+			<svg class="Nobs_gf">
+				<ellipse id="Nobs_gf" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_gg">
+				<ellipse id="States_gg" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div class="slider-container">  <!--t : -->
+        <div class="slider" id="slider-t">
+            <div class="track_t"></div>
+            <div class="thumb" id="thumb-t"></div>
+        </div>
+    </div>
+
+	<div id="Slider_horizontal_gh" class="Slider_horizontal">		  <!--Uniformity-->
+		<div id="Gruppe_714_gi">
+			<svg class="Track_gj">
+				<rect id="Track_gj" rx="1" ry="1" x="0" y="0" width="57.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_gk">
+				<div id="Group_gl" class="">
+					<svg class="Tick_gm">
+						<ellipse id="Tick_gm" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_gn">
+			<svg class="Track_go">
+				<rect id="Track_go" rx="1" ry="1" x="0" y="0" width="89.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_gp">
+				<div id="Group_gq" class="">
+					<svg class="Tick_gr">
+						<ellipse id="Tick_gr" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_gs">
+			<svg class="Nobs_gt">
+				<ellipse id="Nobs_gt" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_gu">
+				<ellipse id="States_gu" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div class="slider-container" id="slider-cont-uf">  <!--Uniformity : -->
+        <div class="slider" id="slider-uf">
+            <div class="track_exten"></div>
+            <div class="thumb" id="thumb-uf"></div>
+        </div>
+        <!--<span>uniqueness</!--<span>-->
+    </div>
+	
+	<div id="Slider_horizontal_gv" class="Slider_horizontal">         <!--Uniqueness-->
+		<div id="Gruppe_714_gw">
+			<svg class="Track_gx">
+				<rect id="Track_gx" rx="1" ry="1" x="0" y="0" width="94.196" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_gy">
+				<div id="Group_gz" class="">
+					<svg class="Tick_g">
+						<ellipse id="Tick_g" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_g" class="">
+					<svg class="Tick_ha">
+						<ellipse id="Tick_ha" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_g">
+			<svg class="Track_g">
+				<rect id="Track_g" rx="1" ry="1" x="0" y="0" width="46.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_g">
+				<div id="Group_ha" class="">
+					<svg class="Tick_hb">
+						<ellipse id="Tick_hb" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_g">
+			<svg class="Nobs_g">
+				<ellipse id="Nobs_g" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_ha">
+				<ellipse id="States_ha" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div class="slider-container" id="slider-cont-uq">  <!--Uniqueness : -->
+        <div class="slider"  id="slider-uq">
+            <div class="track_exten"></div>
+            <div class="thumb" id="thumb-uq"></div>
+        </div>
+        <!--<span>uniqueness</!--<span>-->
+    </span>
+	</img>
+	<div id="Slider_horizontal_hb" class="Slider_horizontal">     <!--Combined extended metric vertical slider-->
+		<div id="Gruppe_714_hc">
+			<svg class="Track_hd">
+				<rect id="Track_hd" rx="1" ry="1" x="0" y="0" width="63.262" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_he">
+				<div id="Group_hf" class="">
+					<svg class="Tick_hg">
+						<ellipse id="Tick_hg" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_hh">
+			<svg class="Track_hi">
+				<rect id="Track_hi" rx="1" ry="1" x="0" y="0" width="32.276" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_hj">
+				<div id="Group_hk" class="">
+					<svg class="Tick_hl">
+						<ellipse id="Tick_hl" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_hm">
+			<svg class="Nobs_hn">
+				<ellipse id="Nobs_hn" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_ho">
+				<ellipse id="States_ho" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div id="Slider_horizontal_hp" class="Slider_horizontal">		  <!--Correlation-->
+		<div id="Gruppe_714_hq">
+			<svg class="Track_hr">
+				<rect id="Track_hr" rx="1" ry="1" x="0" y="0" width="80.196" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_hs">
+				<div id="Group_ht" class="">
+					<svg class="Tick_hu">
+						<ellipse id="Tick_hu" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_hv" class="">
+					<svg class="Tick_hw">
+						<ellipse id="Tick_hw" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_hx">
+			<svg class="Track_hy">
+				<rect id="Track_hy" rx="1" ry="1" x="0" y="0" width="61.052" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_hz">
+				<div id="Group_h" class="">
+					<svg class="Tick_h">
+						<ellipse id="Tick_h" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_h">
+			<svg class="Nobs_h">
+				<ellipse id="Nobs_h" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_h">
+				<ellipse id="States_h" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div>
+	<div class="slider-container" id="slider-cont-co">  <!--Correlation : -->
+        <div class="slider" id="slider-co">
+            <div class="track_exten"></div>
+            <div class="thumb" id="thumb-co"></div>
+        </div>
+        <!--<span>uniqueness</!--<span>-->
+    </span>
+	</div>
+	<!--
+	<div id="Slider_horizontal_h" class="Slider_horizontal">		  
+		<div id="Gruppe_714_h">
+			<svg class="Track_h">
+				<rect id="Track_h" rx="1" ry="1" x="0" y="0" width="474.655" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_h">
+				<div id="Group_ia" class="">
+					<svg class="Tick_ia">
+						<ellipse id="Tick_ia" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_ib" class="">
+					<svg class="Tick_ic">
+						<ellipse id="Tick_ic" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_id" class="">
+					<svg class="Tick_ie">
+						<ellipse id="Tick_ie" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_if" class="">
+					<svg class="Tick_ig">
+						<ellipse id="Tick_ig" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_ih" class="">
+					<svg class="Tick_ii">
+						<ellipse id="Tick_ii" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_ij" class="">
+					<svg class="Tick_ik">
+						<ellipse id="Tick_ik" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_il" class="">
+					<svg class="Tick_im">
+						<ellipse id="Tick_im" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_in" class="">
+					<svg class="Tick_io">
+						<ellipse id="Tick_io" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Gruppe_714_ip">
+			<svg class="Track_iq">
+				<rect id="Track_iq" rx="1" ry="1" x="0" y="0" width="438.145" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_ir">
+				<div id="Group_is" class="">
+					<svg class="Tick_it">
+						<ellipse id="Tick_it" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_iu" class="">
+					<svg class="Tick_iv">
+						<ellipse id="Tick_iv" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_iw" class="">
+					<svg class="Tick_ix">
+						<ellipse id="Tick_ix" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_iy" class="">
+					<svg class="Tick_iz">
+						<ellipse id="Tick_iz" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_i" class="">
+					<svg class="Tick_i">
+						<ellipse id="Tick_i" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_ja" class="">
+					<svg class="Tick_ja">
+						<ellipse id="Tick_ja" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jb" class="">
+					<svg class="Tick_jb">
+						<ellipse id="Tick_jb" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+		<div id="Light__SliderElements2_Knobs_i">
+			<svg class="Nobs_i">
+				<ellipse id="Nobs_i" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_i">
+				<ellipse id="States_i" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+	</div> -->
+
+	<div id="Slider_horizontal_h" class="Slider_horizontal">  <!--Overall Risk Slider - -->
+		<div class="overall_slider-container">
+			<div class="overall_slider-track">
+				<div class="overall_slider-segment red"></div>
+				<div class="overall_slider-segment dark_red"></div>
+				<div class="overall_slider-segment orange"></div>
+				<div class="overall_slider-segment green"></div>
+			</div>
+			<div class="overall_slider-handle" id="overall_slider-handle"></div>
+		</div>	
+
+		<script>
+			const sliderPos = {{ slider_pos }};
+			const sliderHandle = document.getElementById('overall_slider-handle');
+			const sliderContainer = document.querySelector('.overall_slider-container');
+	
+			function updateSliderPosition(pos) {
+				const containerWidth = sliderContainer.clientWidth;
+				const handleWidth = sliderHandle.clientWidth;
+				const position = pos * (containerWidth - handleWidth/2);
+				sliderHandle.style.left = `${position}px`;
+			}
+	
+			updateSliderPosition(sliderPos);	
+
+		</script>
+	</div>
+	
+	<!--
+	<div id="Slider_Element_2_i" class="Slider_Element_2">
+		<img id="Gruppe_maskieren_1_ja" src="{{ url_for('static', filename='img/Gruppe_maskieren_1_ja.png') }}" srcset="{{ url_for('static', filename='img/Gruppe_maskieren_1_ja.png') }} 1x, {{ url_for('static', filename='img/Gruppe_maskieren_1_ja@2x.png') }} 2x">
+			
+		</svg>
+		<div id="Light__SliderElements2_Knobs_jb">
+			<svg class="Nobs_jc">
+				<ellipse id="Nobs_jc" rx="6" ry="6" cx="6" cy="6">
+				</ellipse>
+			</svg>
+			<svg class="States_jd">
+				<ellipse id="States_jd" rx="20" ry="20" cx="20" cy="20">
+				</ellipse>
+			</svg>
+		</div>
+		<div id="Gruppe_714_je">
+			<svg class="Track_jf">
+				<rect id="Track_jf" rx="1" ry="1" x="0" y="0" width="464.887" height="2">
+				</rect>
+			</svg>
+			<div id="Ticks_jg">
+				<div id="Group_jh" class="">
+					<svg class="Tick_ji">
+						<ellipse id="Tick_ji" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jj" class="">
+					<svg class="Tick_jk">
+						<ellipse id="Tick_jk" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jl" class="">
+					<svg class="Tick_jm">
+						<ellipse id="Tick_jm" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jn" class="">
+					<svg class="Tick_jo">
+						<ellipse id="Tick_jo" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jp" class="">
+					<svg class="Tick_jq">
+						<ellipse id="Tick_jq" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jr" class="">
+					<svg class="Tick_js">
+						<ellipse id="Tick_js" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+				<div id="Group_jt" class="">
+					<svg class="Tick_ju">
+						<ellipse id="Tick_ju" rx="1" ry="1" cx="1" cy="1">
+						</ellipse>
+					</svg>
+				</div>
+			</div>
+		</div>
+	</div>
+	-->
+</div>
+
+<script src="/assets/renderer.js"></script>
+
+<!---->
+<!--<script src="{{ url_for('static', filename='Calculate.js') }}"></!--<script>-->
+
+
+<script>
+	document.addEventListener("DOMContentLoaded", function() {
+		// Values passed from Flask
+		const metrics_values = {
+
+			k: {{ metrics.k }},
+			l: {{ metrics.l }},
+			t: {{ metrics.t }},
+
+			uq: {{ metrics.uq }},
+			uf: {{ metrics.uf }},
+			co: {{ metrics.co }}
+		};
+
+		// print the values to the console
+		console.log(metrics_values);
+
+		// Call the function from the external JS file
+		setThumbPositions(metrics_values);
+	});
+</script>
+</script>
+</html>

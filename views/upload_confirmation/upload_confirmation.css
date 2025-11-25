@@ -1,0 +1,1609 @@
+/* Import local fonts */
+@font-face {
+	font-family: 'Source Sans 3';
+	src: url('/assets/fonts/SourceSans3-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Mokoko';
+	src: url('/assets/fonts/MokokoRg.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+.mediaViewInfo {
+	--web-view-name: Upload 1;
+	--web-view-id: Upload_1;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Upload_1;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#Upload_1 {
+	position: absolute;
+	width: 1920px;
+	height: 1080px;
+	background-color: rgba(240,242,248,1);
+	overflow: hidden;
+	--web-view-name: Upload 1;
+	--web-view-id: Upload_1;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Rectangle_78 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_78 {
+	position: absolute;
+	overflow: visible;
+	width: 441px;
+	height: 1080px;
+	left: 0px;
+	top: 0px;
+}
+#Upload {
+	left: 613px;
+	top: 187px;
+	position: absolute;
+	overflow: visible;
+	width: 577px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Group_662 {
+	position: absolute;
+	width: 11px;
+	height: 10.927px;
+	left: 593px;
+	top: 191px;
+	overflow: visible;
+}
+#Path_186 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_186 {
+	overflow: visible;
+	position: absolute;
+	width: 7.877px;
+	height: 13.755px;
+	left: 5.537px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_22 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_22 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.463px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Btn_Help {
+	left: 58px;
+	top: 842px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_Imprint {
+	left: 58px;
+	top: 885px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_PrivacyPolicy {
+	left: 58px;
+	top: 928px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Logo_EAsyAnon_AutoAudit {
+	position: absolute;
+	width: 324px;
+	height: 96px;
+	left: 59px;
+	top: 63px;
+	overflow: visible;
+}
+#EAsyAnon_AutoAudit__Version_10 {
+	left: 58px;
+	top: 990px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 44px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#Btn_Load {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 273px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643 {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26 {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26 {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Load {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Config {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 352px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643_ {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Config {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Calculate {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 431px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643_bc {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bd {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bd {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Calculate {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#In_order_to_obtain_a_comprehen {
+	left: 593px;
+	top: 278px;
+	position: absolute;
+	overflow: visible;
+	width: 645px;
+	height: 222px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Submit_Agreements {
+	left: 594px;
+	top: 804px;
+	position: absolute;
+	overflow: visible;
+	width: 661px;
+	height: 25px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#I_have_read_and_agree_to_the_a {
+	left: 594px;
+	top: 849px;
+	position: absolute;
+	overflow: visible;
+	width: 576px;
+	height: 75px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#checkbox_inactive {
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 1513px;
+	top: 824px;
+	overflow: visible;
+}
+#checkbox {
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Base {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Base {
+	overflow: visible;
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#check-circle {
+	position: absolute;
+	width: 20px;
+	height: 20.001px;
+	left: 14px;
+	top: 14px;
+	overflow: visible;
+}
+#Path_18 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_18 {
+	overflow: visible;
+	position: absolute;
+	width: 22.002px;
+	height: 22.027px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Path_19 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_19 {
+	overflow: visible;
+	position: absolute;
+	width: 15.828px;
+	height: 12.424px;
+	left: 7px;
+	top: 2.006px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Button_small {
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 1312px;
+	top: 944px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bq {
+	fill: rgba(9,46,204,1);
+}
+.Rectangle_26_bq {
+	position: absolute;
+	overflow: visible;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Next {
+	left: 27px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 250px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(240,242,248,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Back_Button_small {
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 1140px;
+	top: 944px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE_bt {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Path_193 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_193 {
+	overflow: visible;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Calculate_bv {
+	left: 42px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 113px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#arrow-left {
+	position: absolute;
+	width: 11px;
+	height: 10.513px;
+	left: 20px;
+	top: 14.487px;
+	overflow: visible;
+}
+#Line_250 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_250 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.513px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Path_195 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_195 {
+	overflow: visible;
+	position: absolute;
+	width: 7.671px;
+	height: 13.341px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_1 {
+	fill: transparent;
+	stroke: rgba(170,173,183,1);
+	stroke-width: 1px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_1 {
+	overflow: visible;
+	position: absolute;
+	width: 969.5px;
+	height: 1px;
+	left: 592px;
+	top: 907.75px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Rectangle_507 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_507 {
+	position: absolute;
+	overflow: visible;
+	width: 459px;
+	height: 229px;
+	left: 592px;
+	top: 510px;
+}
+#Rectangle_509 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_509 {
+	position: absolute;
+	overflow: visible;
+	width: 459px;
+	height: 229px;
+	left: 1102px;
+	top: 510px;
+}
+#Auto_Audit_Passed {
+	left: 618px;
+	top: 534px;
+	position: absolute;
+	overflow: visible;
+	width: 185px;
+	height: 25px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Conventional_Metrics {
+	left: 618px;
+	top: 590px;
+	position: absolute;
+	overflow: visible;
+	width: 193px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Extended_Metrics {
+	left: 618px;
+	top: 626px;
+	position: absolute;
+	overflow: visible;
+	width: 175px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Overall {
+	left: 618px;
+	top: 662px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Data_Base_Subject_Area {
+	left: 1143.291px;
+	top: 534px;
+	position: absolute;
+	overflow: visible;
+	width: 244px;
+	height: 25px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Health {
+	left: 1143.291px;
+	top: 590px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Finance {
+	left: 1143.291px;
+	top: 614px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Education {
+	left: 1143.291px;
+	top: 638px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#E-Commerce {
+	left: 1143.291px;
+	top: 662px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#SocialMedia {
+	left: 1143.291px;
+	top: 686px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Other {
+	left: 1143.291px;
+	top: 700px;
+	position: absolute;
+	overflow: visible;
+	width: 133px;
+	height: 25px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Slider_vertical {
+	position: absolute;
+	width: 12px;
+	height: 129.121px;
+	left: 1504px;
+	top: 590px;
+	overflow: visible;
+}
+#Slider_vertical_cc {
+	transform: translate(0px, 0px) matrix(1,0,0,1,0,0) rotate(180deg);
+	transform-origin: center;
+	position: absolute;
+	width: 12px;
+	height: 129.121px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Gruppe_714 {
+	transform: translate(12px, 129.121px) matrix(1,0,0,1,-33.6262,88.4944) rotate(-90deg);
+	transform-origin: center;
+	position: absolute;
+	width: 79.252px;
+	height: 2px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Track {
+	fill: rgba(9,46,204,1);
+}
+.Track {
+	position: absolute;
+	overflow: visible;
+	width: 2px;
+	height: 79.252px;
+	left: 0px;
+	top: 0px;
+}
+#Ticks {
+	position: absolute;
+	width: 32.929px;
+	height: 2px;
+	left: 0px;
+	top: 25.952px;
+	display: none;
+	overflow: hidden;
+}
+#Group {
+	position: absolute;
+	width: 2px;
+	height: 2px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Tick {
+	fill: rgba(9,46,204,1);
+}
+.Tick {
+	position: absolute;
+	overflow: visible;
+	width: 2px;
+	height: 2px;
+	left: 0px;
+	top: 0px;
+}
+#Group_ci {
+	position: absolute;
+	width: 2px;
+	height: 2px;
+	left: 0px;
+	top: 28px;
+	overflow: visible;
+}
+#Tick_cj {
+	fill: rgba(9,46,204,1);
+}
+.Tick_cj {
+	position: absolute;
+	overflow: visible;
+	width: 2px;
+	height: 2px;
+	left: 0px;
+	top: 0px;
+}
+#Gruppe_714_ck {
+	transform: translate(12px, 129.121px) matrix(1,0,0,1,-19.8203,24.8203) rotate(-90deg);
+	transform-origin: center;
+	position: absolute;
+	width: 51.641px;
+	height: 2px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Track_cl {
+	fill: rgba(180,40,32,1);
+}
+.Track_cl {
+	position: absolute;
+	overflow: visible;
+	width: 2px;
+	height: 51.641px;
+	left: 0px;
+	top: 0px;
+}
+#Ticks_cm {
+	position: absolute;
+	width: 21.456px;
+	height: 3.069px;
+	left: -1.069px;
+	top: 16.911px;
+	display: none;
+	overflow: hidden;
+}
+#Group_cn {
+	position: absolute;
+	width: 2px;
+	height: 2px;
+	left: 1.069px;
+	top: 0px;
+	overflow: visible;
+}
+#Tick_co {
+	fill: rgba(180,40,32,1);
+}
+.Tick_co {
+	position: absolute;
+	overflow: visible;
+	width: 2px;
+	height: 2px;
+	left: 0px;
+	top: 0px;
+}
+#Light__SliderElements2_Knobs {
+	transform: translate(12px, 129.121px) matrix(1,0,0,1,0,43.7588) rotate(-90deg);
+	transform-origin: center;
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Nobs {
+	fill: rgba(9,46,204,1);
+}
+.Nobs {
+	position: absolute;
+	overflow: visible;
+	width: 12px;
+	height: 12px;
+	left: 0px;
+	top: 0px;
+}
+#States {
+	fill: rgba(98,0,238,0.039);
+}
+.States {
+	display: none;
+	position: absolute;
+	overflow: visible;
+	width: 40px;
+	height: 40px;
+	left: -14px;
+	top: -14px;
+}
+#Upload_cs {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 873.555px;
+	top: 590.474px;
+	overflow: visible;
+}
+#Base_ct {
+	fill: rgba(117,178,166,1);
+}
+.Base_ct {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cu {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 873.555px;
+	top: 626px;
+	overflow: visible;
+}
+#Base_cv {
+	/*fill: rgba(180,40,32,1);*/
+	/* fill: rgba(117,178,166,1); */
+}
+.Base_cv {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cw {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 873.555px;
+	top: 661.526px;
+	overflow: visible;
+}
+#Base_cx {
+	/* fill: rgba(180,40,32,1); */
+	/* fill: rgba(117,178,166,1); */
+}
+
+.Base_cx {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_cy {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1362.291px;
+	top: 591px;
+	overflow: visible;
+}
+#Base_cz {
+	fill: rgba(215,219,236,1);
+}
+.Base_cz {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_c {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1362.291px;
+	top: 626.526px;
+	overflow: visible;
+}
+#Base_c {
+	fill: rgba(215,219,236,1);
+}
+.Base_c {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_da {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1362.291px;
+	top: 662.053px;
+	overflow: visible;
+}
+#Base_da {
+	fill: rgba(215,219,236,1);
+}
+.Base_da {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Upload_db {
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 1362.291px;
+	top: 697.109px;
+	overflow: visible;
+}
+#Base_db {
+	fill: rgba(215,219,236,1);
+}
+.Base_db {
+	overflow: visible;
+	position: absolute;
+	width: 24.891px;
+	height: 24.891px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#x_b {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 1369px;
+	top: 597px;
+	overflow: visible;
+}
+#Line_252 {
+	fill: transparent;
+	stroke: rgba(180,40,32,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_252 {
+	overflow: visible;
+	position: absolute;
+	width: 14.828px;
+	height: 14.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_253 {
+	fill: transparent;
+	stroke: rgba(180,40,32,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_253 {
+	overflow: visible;
+	position: absolute;
+	width: 14.828px;
+	height: 14.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#x_c {
+	position: absolute;
+	width: 12px;
+	height: 12px;
+	left: 1369px;
+	top: 633px;
+	overflow: visible;
+}
+#Line_252_da {
+	fill: transparent;
+	stroke: rgba(180,40,32,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_252_da {
+	overflow: visible;
+	position: absolute;
+	width: 14.828px;
+	height: 14.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_253_db {
+	fill: transparent;
+	stroke: rgba(180,40,32,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_253_db {
+	overflow: visible;
+	position: absolute;
+	width: 14.828px;
+	height: 14.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_712 {
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	left: 58px;
+	top: 589px;
+	overflow: visible;
+}
+#Path_191 {
+	fill: rgba(9,46,204,1);
+}
+.Path_191 {
+	overflow: visible;
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	transform: translate(-58.243px, -220px) matrix(1,0,0,1,58.2432,220) rotate(180deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+#Upload_de {
+	left: 26.757px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 284px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(255,255,255,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_PersonalDetails {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 510px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643_dg {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_dh {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_dh {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Personal_details {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+
+#Buttons_AutoAudit {
+	position: absolute;
+	width: 171px;
+	height: 43px;
+	left: 1654px;
+	top: 82px;
+	overflow: visible;
+}
+#Group_693 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 64px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_4 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_4 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#square {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.square {
+	position: absolute;
+	overflow: visible;
+	width: 20px;
+	height: 20px;
+	left: 13px;
+	top: 13px;
+}
+#Group_694 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 128px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_2 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_2 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#x {
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	left: 13px;
+	top: 13px;
+	overflow: visible;
+}
+#Line_239 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_239 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_240 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_240 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_695 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_3 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_3 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#Line_241 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_241 {
+	overflow: visible;
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	transform: translate(-1562px, -82px) matrix(1,0,0,1,1574.9999,95) rotate(135deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+
+/*  */
+/* Style for the checkbox */
+/*
+body {
+	font-family: Arial, sans-serif;
+}
+	*/
+
+	#checkboxForm {
+		text-align: left;
+		font-family: "Source Sans 3";
+		font-style: normal;
+		font-weight: 400;
+		font-size: 16px;
+		color: rgba(78,79,86,1);
+		letter-spacing: 0.2px;
+	}
+
+	.container {
+		margin: 20px;
+		position: relative; /* Ensure relative positioning for absolute children */
+	}
+	.checkbox-container {
+		position: absolute; /* Position each container absolutely */
+	}
+	/* Individual positions */
+	#healthcare-container {
+		top: 580px;
+		left: 1143.29px;
+	}
+	#finance-container {
+		left: 1143.291px;
+		top: 604px;
+	}
+	#education-container {
+		left: 1143.291px;
+		top: 628px;
+	}
+	#ecommerce-container {
+		left: 1143.291px;
+		top: 652px;
+	}
+	#socialmedia-container {
+		left: 1143.291px;
+		top: 676px;
+	}
+	#other-container {
+		left: 1143.291px;
+		top: 700px;
+	}
+
+
+
+
+
+	.checkbox-container input[type="checkbox"] {
+		display: none;
+	}
+	.checkbox-container input[type="checkbox"] + label {
+		display: inline-block;
+		width: 20px;
+		height: 20px;
+		background-color: #e0e3ef;
+		border-radius: 5px;
+		position: relative;
+		/* cursor: pointer; */
+	}
+	.checkbox-container input[type="checkbox"]:checked + label {
+		background-color: #e0e3ef;
+	}
+	.checkbox-container input[type="checkbox"]:checked + label::after {
+		content: '✕';
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		color: #092ECC;
+		font-size: 18px;
+		font-weight: 1000;
+		line-height: 20px;
+	}
+	.checkbox-label {
+		position:absolute;
+		margin-left: 20px;
+		text-align: top;
+		white-space: nowrap;
+	}
+	.submit-button {
+		display: inline-block;
+		padding: 10px 20px;
+		background-color: #007bff;
+		color: white;
+		cursor: pointer;
+		border-radius: 5px;
+		text-align: center;
+		margin-top: 10px;
+	}
+	.submit-button:hover {
+		background-color: #0056b3;
+	}
+
+
+
+
+
+/* Styles for agreement checkbox */
+
+.agreement_cb-class {
+	position: absolute;
+	left: 1513px;
+	top: 824px;
+	display: block;
+	padding-left: 30px;
+	margin-bottom: 12px;
+	cursor: pointer;
+	font-size: 22px;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+
+.agreement_cb-class input {
+	position: absolute;
+	opacity: 0;
+	cursor: pointer;
+	height: 0;
+	width: 0;
+}
+
+.checkmark {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 20px;
+	width: 20px;
+	background-color: #fff;
+	border: 2px solid #0000FF;
+	border-radius: 4px;
+}
+
+.agreement_cb-class input:checked ~ .checkmark {
+	background-color: #0000FF;
+	border: 2px solid #0000FF;
+}
+
+.checkmark:after {
+	content: "";
+	position: absolute;
+	display: none;
+}
+
+.agreement_cb-class input:checked ~ .checkmark:after {
+	display: block;
+}
+
+.agreement_cb-class .checkmark:after {
+	left: 7px;
+	top: 3px;
+	width: 5px;
+	height: 10px;
+	border: solid white;
+	border-width: 0 3px 3px 0;
+	transform: rotate(45deg);
+}
+
+

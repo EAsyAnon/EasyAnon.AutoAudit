@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Load</title>
+<link rel="stylesheet" type="text/css" id="applicationStylesheet" href="/views/load/load.css"/>
+<script id="applicationScript" type="text/javascript" src="/views/load/load.js"></script>
+<script id="navigator" type="text/javascript" src="{{ url_for('static', filename='navigator.js') }}"></script>
+<script id="version-loader" type="text/javascript" src="{{ url_for('static', filename='version-loader.js') }}"></script>
+</head>
+<body>
+<div id="Load">
+	<svg class="Rectangle_78">
+		<rect id="Rectangle_78" rx="0" ry="0" x="0" y="0" width="441" height="1080">
+		</rect>
+	</svg>
+	<div id="Btn_Help" onclick="application.goToHelp(event)">
+		<span>Help</span>
+	</div>
+	<div id="Btn_Imprint" onclick="application.goToImprint(event)">
+		<span>Imprint</span>
+	</div>
+	<div id="Btn_PrivacyPolicy" onclick="application.goToPrivacyPolicy(event)">
+		<span>Privacy Policy</span>
+	</div>
+
+	<div id="Group_662">
+		<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+			<g id="Group_662" data-name="Group 662" transform="translate(-697 -229.122)">
+				<path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				<line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+			</g>
+		</svg>
+	</div>
+	
+			  
+
+
+	<div id="Inhalt_Button">
+		<div id="METADATA">
+			<span>{"config":{},"type":"Input","nodeName":"Input","children":["a55da022-ff96-4650-bf5c-7ecd8378bd91","ccbbd64f-a7ce-4f4a-ac6e-371be02eb850","fcadb439-cf6d-403b-b870-85cf1dfa240c","ee1d631c-2a7b-4e54-8b71-ae395a911d64","4f005587-450d-474f-b793-d5e6bfb6450c","312af043-8ac9-47bc-bf97-dcf15a775190","55211892-d20a-44ab-9b68-503ff4ab30fd","7a2c4504-fbb3-48d4-a765-cc7b5b166186","994c8487-98bc-41b5-bc77-9f779c17ba08"],"__plugin":"Mockup","__version":"1.5.0","__lastUpdate":"2024-02-27T13:05:45.091Z"}</span>
+		</div>
+		<svg class="Area" viewBox="2.982 0 654.018 48">
+			<path id="Area" d="M 11.09748649597168 0 L 648.929931640625 0 C 657.8203125 0 656.9786376953125 7.163443565368652 656.9786376953125 16 L 656.9786376953125 32 C 656.9786376953125 40.83655548095703 657.8203125 48 648.929931640625 48 L 11.09748649597168 48 C 2.207089900970459 48 3 40.83655548095703 3 32 L 3 16 C 3 7.163443565368652 2.207089900970459 0 11.09748649597168 0 Z">
+			</path>
+		</svg>
+		<div id="CSVFile_Name">
+			<span>{{ csvfile_data }}</span>
+		</div>
+		<div id="Icon">
+			<div id="METADATA_">
+				<span>{"config":{},"type":"Icon","nodeName":"Icon","__plugin":"Mockup","__version":"1.5.0","__lastUpdate":"2024-02-27T13:05:43.991Z"}</span>
+			</div>
+			<svg class="Area_">
+				<rect id="Area_" rx="0" ry="0" x="0" y="0" width="18" height="18">
+				</rect>
+			</svg>
+			<div id="Icon_">
+				<div id="METADATA_ba">
+					<span>{"config":{},"nodeName":"Icon","type":"Group","theme":"Foundation","__plugin":"Mockup","__version":"1.5.0","__lastUpdate":"2024-02-27T13:05:43.365Z"}</span>
+				</div>
+				<svg class="Path" viewBox="1.162 2.249 15.677 13.673">
+					<path id="Path" d="M 15.63000011444092 3.45799994468689 C 14.01900005340576 1.845999956130981 11.4060001373291 1.845999956130981 9.795000076293945 3.457000017166138 L 9 4.252999782562256 L 8.204999923706055 3.45799994468689 C 6.593999862670898 1.845999956130981 3.980999946594238 1.845999956130981 2.369999885559082 3.45799994468689 C 0.7590000033378601 5.068999767303467 0.7590000033378601 7.681000232696533 2.369999885559082 9.293000221252441 L 3.164999961853027 10.08800029754639 L 9 15.92199993133545 L 14.83500003814697 10.08699989318848 L 15.63000011444092 9.291999816894531 C 17.24200057983398 7.681000232696533 17.24200057983398 5.068999767303467 15.63000011444092 3.457000017166138 Z">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Label">
+			<span>Label</span>
+		</div>
+	</div>
+	<img id="Logo_EAsyAnon_AutoAudit" src="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }}" srcset="{{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit.png') }} 1x, {{ url_for('static', filename='img/Logo_EAsyAnon_AutoAudit@2x.png') }} 2x">
+		
+	<div id="Dataset_to_be_audited">
+		<span>Dataset to be audited</span>
+	</div>
+	<div id="Additional_meta_description">
+		<span>Additional meta description</span>
+	</div>
+	<div id="Load_">
+		<span>Load</span>
+	</div>
+		<div id="Btn_Load" class="Menu_Button_blue_ACTIVE">
+		<svg class="Path_191" viewBox="0 -0.081 382.757 45.081">
+			<path id="Path_191" d="M 0 0 L 363.0104675292969 -0.0810546875 C 374.2945556640625 -0.0810546875 382.7568359375 10.6159782409668 382.7568359375 22.15478515625 C 382.7568359375 35.46879196166992 373.8661193847656 44.8494873046875 360.8460083007812 44.8494873046875 L 0 45 L 0 0 Z">
+			</path>
+		</svg>
+		<div id="Load_bc">
+			<span>Load</span>
+		</div>
+	</div>
+	<div id="Btn_Config" class="Men__Button_hell">
+		<div id="Group_643">
+			<svg class="Rectangle_26">
+				<rect id="Rectangle_26" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Config">
+				<span>Config</span>
+			</div>
+		</div>
+	</div>
+	<div id="Btn_Calculate" class="Men__Button_hell">
+		<div id="Group_643_bi">
+			<svg class="Rectangle_26_bj">
+				<rect id="Rectangle_26_bj" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Calculate">
+				<span>Calculate</span>
+			</div>
+		</div>
+	</div>
+
+	<div id="Btn_PersonalDetails" class="Men__Button_hell">
+		<div id="Group_643_ed">
+			<svg class="Rectangle_26_ee">
+				<rect id="Rectangle_26_ee" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Personal_details">
+				<span>Personal details</span>
+			</div>
+		</div>
+	</div>
+
+	<div id="Btn_Upload" class="Men__Button_hell">
+		<div id="Group_643_bm">
+			<svg class="Rectangle_26_bn">
+				<rect id="Rectangle_26_bn" rx="22" ry="22" x="0" y="0" width="325" height="45">
+				</rect>
+			</svg>
+			<div id="Upload">
+				<span>Upload</span>
+			</div>
+		</div>
+	</div>
+	<div id="EAsyAnon_AutoAudit__Version_10">
+		<span>EAsyAnon AutoAudit <br/>Version: 1.0</span>
+	</div>
+	<div onclick="handleConfigButtonClick(event)" id="Button_small" class="Button_small">
+		<div id="Button_blue_ACTIVATE">
+			<svg class="Rectangle_26_bs">
+				<rect id="Rectangle_26_bs" rx="22" ry="22" x="0" y="0" width="250" height="45">
+				</rect>
+			</svg>
+			<div id="Config_bt">
+				<span>Continue To Config</span>
+			</div>
+		</div>
+	</div>
+	<div id="Buttons_AutoAudit" class="Buttons_AutoAudit">
+		<div id="Group_693">
+			<svg class="Ellipse_4">
+				<ellipse id="Ellipse_4" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<svg class="square">
+				<rect id="square" rx="2" ry="2" x="0" y="0" width="18" height="18">
+				</rect>
+			</svg>
+		</div>
+		<div id="Group_694">
+			<svg class="Ellipse_2">
+				<ellipse id="Ellipse_2" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<div id="x">
+				<svg class="Line_239" viewBox="0 0 17 17">
+					<path id="Line_239" d="M 17 0 L 0 17">
+					</path>
+				</svg>
+				<svg class="Line_240" viewBox="0 0 17 17">
+					<path id="Line_240" d="M 0 0 L 17 17">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Group_695">
+			<svg class="Ellipse_3">
+				<ellipse id="Ellipse_3" rx="21.5" ry="21.5" cx="21.5" cy="21.5">
+				</ellipse>
+			</svg>
+			<svg class="Line_241" viewBox="0 0 17 17">
+				<path id="Line_241" d="M 0 0 L 17 17">
+				</path>
+			</svg>
+		</div>
+	</div>
+	<div onclick="application.goToStart(event)" id="Back_Button_small" class="Back_Button_small">
+		<div id="Button_blue_ACTIVATE_b">
+			<svg class="Path_193" viewBox="0 0 154 45">
+				<path id="Path_193" d="M 22 0 L 132 0 C 144.1502685546875 0 154 9.849735260009766 154 22 L 154 23 C 154 35.15026473999023 144.1502685546875 45 132 45 L 22 45 C 9.849735260009766 45 0 35.15026473999023 0 23 L 0 22 C 0 9.849735260009766 9.849735260009766 0 22 0 Z">
+				</path>
+			</svg>
+			<div id="Exit">
+				<span>Home</span>
+			</div>
+		</div>
+
+		<div id="arrow-left">
+			<svg xmlns="http://www.w3.org/2000/svg" width="13" height="13.755" viewBox="0 0 13 13.755">
+				<g id="Group_662" data-name="Group 662" transform="translate(710 242.877) rotate(180)">
+				  <path id="Path_186" data-name="Path 186" d="M12,18.927l5.463-5.463L12,8" transform="translate(691.537 222.537)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <line id="Line_22" data-name="Line 22" x2="11" transform="translate(698 236)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				</g>
+			  </svg>
+			  
+		</div>
+
+	</div>
+	<div id="Input_Field" class="Input_Field">
+		<div id="METADATA_ce">
+			<span>{"config":{},"type":"Input","nodeName":"Input","children":["a55da022-ff96-4650-bf5c-7ecd8378bd91","ccbbd64f-a7ce-4f4a-ac6e-371be02eb850","fcadb439-cf6d-403b-b870-85cf1dfa240c","ee1d631c-2a7b-4e54-8b71-ae395a911d64","4f005587-450d-474f-b793-d5e6bfb6450c","312af043-8ac9-47bc-bf97-dcf15a775190","55211892-d20a-44ab-9b68-503ff4ab30fd","7a2c4504-fbb3-48d4-a765-cc7b5b166186","994c8487-98bc-41b5-bc77-9f779c17ba08"],"__plugin":"Mockup","__version":"1.5.0","__lastUpdate":"2024-02-27T13:05:45.091Z"}</span>
+		</div>
+		<svg class="Area_cf" viewBox="2.982 0 654.018 48">
+			<path id="Area_cf" d="M 11.09748649597168 0 L 648.929931640625 0 C 657.8203125 0 656.9786376953125 7.163443565368652 656.9786376953125 16 L 656.9786376953125 32 C 656.9786376953125 40.83655548095703 657.8203125 48 648.929931640625 48 L 11.09748649597168 48 C 2.207089900970459 48 3 40.83655548095703 3 32 L 3 16 C 3 7.163443565368652 2.207089900970459 0 11.09748649597168 0 Z">
+			</path>
+		</svg>
+		<div id="JSONFile_Name">
+			<span>{{ jsonfile_data }}</span>
+		</div>
+		<div id="Icon_ch">
+			<div id="METADATA_ci">
+				<span>{"config":{},"type":"Icon","nodeName":"Icon","__plugin":"Mockup","__version":"1.5.0","__lastUpdate":"2024-02-27T13:05:43.991Z"}</span>
+			</div>
+			<svg class="Area_cj">
+				<rect id="Area_cj" rx="0" ry="0" x="0" y="0" width="18" height="18">
+				</rect>
+			</svg>
+			<div id="Icon_ck">
+				<div id="METADATA_cl">
+					<span>{"config":{},"nodeName":"Icon","type":"Group","theme":"Foundation","__plugin":"Mockup","__version":"1.5.0","__lastUpdate":"2024-02-27T13:05:43.365Z"}</span>
+				</div>
+				<svg class="Path_cm" viewBox="1.162 2.249 15.677 13.673">
+					<path id="Path_cm" d="M 15.63000011444092 3.45799994468689 C 14.01900005340576 1.845999956130981 11.4060001373291 1.845999956130981 9.795000076293945 3.457000017166138 L 9 4.252999782562256 L 8.204999923706055 3.45799994468689 C 6.593999862670898 1.845999956130981 3.980999946594238 1.845999956130981 2.369999885559082 3.45799994468689 C 0.7590000033378601 5.068999767303467 0.7590000033378601 7.681000232696533 2.369999885559082 9.293000221252441 L 3.164999961853027 10.08800029754639 L 9 15.92199993133545 L 14.83500003814697 10.08699989318848 L 15.63000011444092 9.291999816894531 C 17.24200057983398 7.681000232696533 17.24200057983398 5.068999767303467 15.63000011444092 3.457000017166138 Z">
+					</path>
+				</svg>
+			</div>
+		</div>
+		<div id="Label_cn">
+			<span>Label</span>
+		</div>
+	</div>
+	<div id="This_step_is_completely_local_">
+		<span>This step is completely local. No data is transmitted to EAsyAnon or other third parties. Please upload the anonymised dataset and the meta description created from the EAsyAnon Recommender.</span>
+	</div>
+	<div id="Btn_loadjson" class="upload_inactive">
+		<form id="jsonForm" action="/load_json" method="post" enctype="multipart/form-data" style="display:none;">
+			<input type="file" id="jsonInput" name="file" accept=".json">
+		</form>
+	
+	<script>
+			document.getElementById('Btn_loadjson').onclick = function() {
+				document.getElementById('jsonInput').click();
+			};
+	
+			document.getElementById('jsonInput').onchange = function() {
+				document.getElementById('jsonForm').submit();
+			};
+	</script>
+
+		<div id="Upload_cq">
+			<svg id="upload_inactive" data-name="upload inactive" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+				<g id="Upload">
+				  <g id="Base" fill="none">
+					<path d="M8,0H40a8,8,0,0,1,8,8V40a8,8,0,0,1-8,8H8a8,8,0,0,1-8-8V8A8,8,0,0,1,8,0Z" stroke="none"/>
+					<path d="M 8 2 C 4.69158935546875 2 2 4.69158935546875 2 8 L 2 40 C 2 43.30841064453125 4.69158935546875 46 8 46 L 40 46 C 43.30841064453125 46 46 43.30841064453125 46 40 L 46 8 C 46 4.69158935546875 43.30841064453125 2 40 2 L 8 2 M 8 0 L 40 0 C 44.41828155517578 0 48 3.581718444824219 48 8 L 48 40 C 48 44.41828155517578 44.41828155517578 48 40 48 L 8 48 C 3.581718444824219 48 0 44.41828155517578 0 40 L 0 8 C 0 3.581718444824219 3.581718444824219 0 8 0 Z" stroke="none" fill="#092ecc"/>
+				  </g>
+				</g>
+				<g id="upload-2" data-name="upload" transform="translate(12 12)">
+				  <path id="Path_20" data-name="Path 20" d="M21,15v4a2,2,0,0,1-2,2H5a2,2,0,0,1-2-2V15" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <path id="Path_21" data-name="Path 21" d="M17,8,12,3,7,8" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <line id="Line_2" data-name="Line 2" y2="12" transform="translate(12 3)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				</g>
+			  </svg>
+			  
+		</div>
+
+
+	</div>
+	<div id="Btn_loadcsv" class="upload"> 	<!-- Dataset load button -->
+		<form id="csvForm" action="/load_csv" method="post" enctype="multipart/form-data" style="display:none;">
+			<input type="file" id="csvInput" name="file" accept=".csv">
+		</form>
+	
+	<script>
+			document.getElementById('Btn_loadcsv').onclick = function() {
+				document.getElementById('csvInput').click();
+			};
+	
+			document.getElementById('csvInput').onchange = function() {
+				document.getElementById('csvForm').submit();
+			};
+	</script>
+
+		<div id="Upload_cx">
+			<svg id="upload_inactive" data-name="upload inactive" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+				<g id="Upload">
+				  <g id="Base" fill="none">
+					<path d="M8,0H40a8,8,0,0,1,8,8V40a8,8,0,0,1-8,8H8a8,8,0,0,1-8-8V8A8,8,0,0,1,8,0Z" stroke="none"/>
+					<path d="M 8 2 C 4.69158935546875 2 2 4.69158935546875 2 8 L 2 40 C 2 43.30841064453125 4.69158935546875 46 8 46 L 40 46 C 43.30841064453125 46 46 43.30841064453125 46 40 L 46 8 C 46 4.69158935546875 43.30841064453125 2 40 2 L 8 2 M 8 0 L 40 0 C 44.41828155517578 0 48 3.581718444824219 48 8 L 48 40 C 48 44.41828155517578 44.41828155517578 48 40 48 L 8 48 C 3.581718444824219 48 0 44.41828155517578 0 40 L 0 8 C 0 3.581718444824219 3.581718444824219 0 8 0 Z" stroke="none" fill="#092ecc"/>
+				  </g>
+				</g>
+				<g id="upload-2" data-name="upload" transform="translate(12 12)">
+				  <path id="Path_20" data-name="Path 20" d="M21,15v4a2,2,0,0,1-2,2H5a2,2,0,0,1-2-2V15" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <path id="Path_21" data-name="Path 21" d="M17,8,12,3,7,8" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				  <line id="Line_2" data-name="Line 2" y2="12" transform="translate(12 3)" fill="none" stroke="#092ecc" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+				</g>
+			  </svg>
+			  
+			  
+			  
+		</div>
+
+	</div>
+</div>
+<script src="/assets/renderer.js"></script>
+<script>
+
+	let is_data = {{ isdata | tojson }};
+	let is_meta = {{ ismeta | tojson }};
+	let upload_verification = {{ data_meta_verification | tojson }};
+</script>
+
+</body>
+</html>

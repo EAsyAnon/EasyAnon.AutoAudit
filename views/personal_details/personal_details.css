@@ -1,0 +1,1814 @@
+/* Import local fonts */
+@font-face {
+	font-family: 'Source Sans 3';
+	src: url('/assets/fonts/SourceSans3-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Mokoko';
+	src: url('/assets/fonts/MokokoRg.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	src: url('/assets/fonts/NotoSans-Bold.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal;
+}
+
+.mediaViewInfo {
+	--web-view-name: Personal Details / Registration;
+	--web-view-id: Personal_Details__Registration;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Personal_Details__Registration;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#Personal_Details__Registration {
+	position: absolute;
+	width: 1920px;
+	height: 1080px;
+	background-color: rgba(240,242,248,1);
+	overflow: hidden;
+	--web-view-name: Personal Details / Registration;
+	--web-view-id: Personal_Details__Registration;
+	--web-scale-on-resize: true;
+	--web-enable-deep-linking: true;
+}
+#Rectangle_78 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_78 {
+	position: absolute;
+	overflow: visible;
+	width: 441px;
+	height: 1080px;
+	left: 0px;
+	top: 0px;
+}
+#Btn_Help {
+	left: 58px;
+	top: 842px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_Imprint {
+	left: 58px;
+	top: 885px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_PrivacyPolicy {
+	left: 58px;
+	top: 928px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Logo_EAsyAnon_AutoAudit {
+	position: absolute;
+	width: 324px;
+	height: 96px;
+	left: 59px;
+	top: 63px;
+	overflow: visible;
+}
+#EAsyAnon_AutoAudit__Version_10 {
+	left: 58px;
+	top: 990px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 44px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#Btn_Load {				/* Btn_Load */
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 273px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643 {					
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26 {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26 {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Load {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Config {			/* Btn_Config */
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 352px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643_ {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Config {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Calculate {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 431px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Group_643_ba {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ba {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ba {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Calculate {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Group_664 {
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	left: 58.243px;
+	top: 510px;
+	overflow: visible;
+}
+#Path_191 {
+	fill: rgba(9,46,204,1);
+}
+.Path_191 {
+	overflow: visible;
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	transform: translate(-58.243px, -220px) matrix(1,0,0,1,58.2432,220) rotate(180deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+#PERSONAL_DETAILS {
+	left: 26.757px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 284px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(255,255,255,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Group_662 {
+	position: absolute;
+	width: 11px;
+	height: 10.927px;
+	left: 593px;
+	top: 191px;
+	overflow: visible;
+}
+#Path_186 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_186 {
+	overflow: visible;
+	position: absolute;
+	width: 7.877px;
+	height: 13.755px;
+	left: 5.537px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_22 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_22 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.463px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Registration {
+	left: 613px;
+	top: 187px;
+	position: absolute;
+	overflow: visible;
+	width: 577px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Full_Name {
+	left: 593.018px;
+	top: 278px;
+	position: absolute;
+	overflow: visible;
+	width: 264px;
+	height: 25px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Adress {
+	left: 595.5px;
+	top: 405.5px;
+	position: absolute;
+	overflow: visible;
+	width: 264px;
+	height: 25px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+/* #Input_Field_short */
+#first-name-container{
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 593px;
+	top: 317px;
+	overflow: visible;
+}
+#METADATA {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area {
+	fill: rgba(255,255,255,1);
+}
+.Area {
+	overflow: visible;
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 64px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_bp {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_bq {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_bq {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_br {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_bs {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+/* #Input_Field_short_bv */ 
+#street-address-container {
+	position: absolute;
+	width: 708.907px;
+	height: 48px;
+	left: 595.482px;
+	top: 444.5px;
+	overflow: visible;
+}
+#METADATA_bw {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_bx {
+	fill: rgba(255,255,255,1);
+}
+.Area_bx {
+	overflow: visible;
+	position: absolute;
+	width: 708.907px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_by {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 85px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_bz {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_b {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_b {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_b {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_b {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_ca {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_b {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_b {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_b {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+/* #Input_Field_short_b  */
+#city-container {
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 595.482px;
+	top: 506.5px;
+	overflow: visible;
+}
+#METADATA_cb {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_ca {
+	fill: rgba(255,255,255,1);
+}
+.Area_ca {
+	overflow: visible;
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_b {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 24px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_ca {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_cc {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cc {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_cc {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_cd {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_ce {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_cf {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_cf {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_cg {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+
+/* #Input_Field_short_ch */
+#zip-container {
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 595.482px;
+	top: 568.5px;
+	overflow: visible;
+}
+#METADATA_ci {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cj {
+	fill: rgba(255,255,255,1);
+}
+.Area_cj {
+	overflow: visible;
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_ck {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 99px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_cl {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_cm {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cn {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_cn {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_co {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_cp {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_cq {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_cq {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_cr {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+/* #Input_Field_short_cs */
+#last-name-container {
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 1087px;
+	top: 317px;
+	overflow: visible;
+}
+#METADATA_ct {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cu {
+	fill: rgba(255,255,255,1);
+}
+.Area_cu {
+	overflow: visible;
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_cv {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 63px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_cw {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_cx {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cy {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_cy {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_cz {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_c {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_c {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_c {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_c {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+/* #Input_Field_short_c */
+#house-number-container {
+	position: absolute;
+	width: 239.874px;
+	height: 48px;
+	left: 1322.126px;
+	top: 444.5px;
+	overflow: visible;
+}
+#METADATA_da {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_c {
+	fill: rgba(255,255,255,1);
+}
+.Area_c {
+	overflow: visible;
+	position: absolute;
+	width: 239.874px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_c {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 87px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_c {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_db {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_da {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_da {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_da {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_dc {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_dc {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_dc {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_dd {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+/* #Input_Field_short_de */
+#state-province-container {
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 1089.482px;
+	top: 506.5px;
+	overflow: visible;
+}
+#METADATA_df {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_dg {
+	fill: rgba(255,255,255,1);
+}
+.Area_dg {
+	overflow: visible;
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_dh {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 92px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_di {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_dj {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_dk {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_dk {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_dl {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_dm {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_dn {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_dn {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_do {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+/* #Input_Field_short_dp */
+#country-container {
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 1089.482px;
+	top: 568.5px;
+	overflow: visible;
+}
+#METADATA_dq {
+	display: none;
+	left: -1.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_dr {
+	fill: rgba(255,255,255,1);
+}
+.Area_dr {
+	overflow: visible;
+	position: absolute;
+	width: 475px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Value_ds {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 48px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(28,33,38,1);
+}
+#Icon_dt {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 451.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_du {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_dv {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_dv {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_dw {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.303px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_dx {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_dy {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_dy {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_dz {
+	display: none;
+	left: -1.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+#Button_blue {
+	position: absolute;
+	width: 310px;
+	height: 45px;
+	left: 1254.482px;
+	top: 667.25px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 310px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_d {
+	fill: rgba(9,46,204,1);
+}
+.Rectangle_26_d {
+	position: absolute;
+	overflow: visible;
+	width: 310px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Continue {
+	left: 27px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 269px;
+	height: 22px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(240,242,248,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Btn_Upload {				/* Button Upload */
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 589px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_d {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ea {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ea {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Upload {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Buttons_AutoAudit {
+	position: absolute;
+	width: 171px;
+	height: 43px;
+	left: 1654px;
+	top: 82px;
+	overflow: visible;
+}
+#Group_693 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 64px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_4 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_4 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#square {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.square {
+	position: absolute;
+	overflow: visible;
+	width: 20px;
+	height: 20px;
+	left: 13px;
+	top: 13px;
+}
+#Group_694 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 128px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_2 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_2 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#x {
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	left: 13px;
+	top: 13px;
+	overflow: visible;
+}
+#Line_239 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_239 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_240 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_240 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_695 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_3 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_3 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#Line_241 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_241 {
+	overflow: visible;
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	transform: translate(-1562px, -82px) matrix(1,0,0,1,1574.9999,95) rotate(135deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+
+/*  */
+
+
+/* Input fields formattings */
+
+input {
+	padding: 10px;
+	border: 1px solid #f8f8f8;
+	border-radius: 4px;
+	/*width: 475px;*/
+}
+
+input:focus {
+    border-color: #092ECC; 
+    outline: none; 
+}
+
+#first-name {
+	width: 475px;
+}
+#last-name {
+	width: 475px;
+}
+#street-address {
+	width: 708.91px;
+}
+#house-number {
+	width: 239.87px;
+}
+#city {
+	width: 475px;
+}
+#state-province {
+	width: 475px;
+}
+#postal-zip-code {
+	width: 475px;
+}
+#country {
+	width: 475px;
+}
+
+

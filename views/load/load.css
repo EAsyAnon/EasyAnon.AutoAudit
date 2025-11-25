@@ -1,0 +1,1233 @@
+/* Import local fonts */
+@font-face {
+	font-family: 'Source Sans 3';
+	src: url('/assets/fonts/SourceSans3-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Mokoko';
+	src: url('/assets/fonts/MokokoRg.otf') format('opentype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'Noto Sans';
+	src: url('/assets/fonts/NotoSans-Bold.ttf') format('truetype');
+	font-weight: bold;
+	font-style: normal;
+}
+
+.mediaViewInfo {
+	--web-view-name: Load;
+	--web-view-id: Load;
+	--web-scale-on-resize: true;
+	--web-application: true;
+	--web-enable-deep-linking: true;
+}
+:root {
+	--web-view-ids: Load;
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	border: none;
+}
+#Load {
+	position: absolute;
+	width: 1920px;
+	height: 1080px;
+	background-color: rgba(240,242,248,1);
+	overflow: hidden;
+	--web-view-name: Load;
+	--web-view-id: Load;
+	--web-scale-on-resize: true;
+	--web-application: true;
+	--web-enable-deep-linking: true;
+}
+
+#Rectangle_78 {
+	fill: rgba(255,255,255,1);
+}
+.Rectangle_78 {
+	position: absolute;
+	overflow: visible;
+	width: 441px;
+	height: 1080px;
+	left: 0px;
+	top: 0px;
+}
+#Btn_Help {
+	left: 58px;
+	top: 842px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 21px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Btn_Imprint {
+	left: 58px;
+	top: 885px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 21px;
+	--web-animation: fadein undefineds undefined;
+	--web-action-type: view;
+	--web-action-target: Imprint;
+	cursor: pointer;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#Btn_PrivacyPolicy {
+	left: 58px;
+	top: 928px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 21px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+	cursor: pointer;
+}
+#Group_662 {
+	position: absolute;
+	width: 11px;
+	height: 10.927px;
+	left: 593px;
+	top: 191px;
+	overflow: visible;
+}
+#Path_186 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_186 {
+	overflow: visible;
+	position: absolute;
+	width: 7.877px;
+	height: 13.755px;
+	left: 5.537px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_22 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_22 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.463px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Inhalt_Button {
+	position: absolute;
+	width: 654.018px;
+	height: 48px;
+	left: 842.982px;
+	top: 422px;
+	overflow: visible;
+}
+#METADATA {
+	display: none;
+	left: -2.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area {
+	fill: rgba(255,255,255,1);
+}
+.Area {
+	overflow: visible;
+	position: absolute;
+	width: 654.018px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#CSVFile_Name {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 313px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(78,79,86,1);
+}
+#Icon {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 624.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_ {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_ {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_ {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_ {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.304px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_ba {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label {
+	display: none;
+	left: -2.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+#Logo_EAsyAnon_AutoAudit {
+	position: absolute;
+	width: 324px;
+	height: 96px;
+	left: 59px;
+	top: 63px;
+	overflow: visible;
+}
+#Dataset_to_be_audited {
+	left: 592px;
+	top: 434px;
+	position: absolute;
+	overflow: visible;
+	width: 264px;
+	height: 24px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Additional_meta_description {
+	left: 592px;
+	top: 520px;
+	position: absolute;
+	overflow: visible;
+	width: 264px;
+	height: 24px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Load_ {
+	left: 613px;
+	top: 187px;
+	position: absolute;
+	overflow: visible;
+	width: 577px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Load {
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	left: 58.243px;
+	top: 272.919px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Path_191 {
+	fill: rgba(9,46,204,1);
+}
+.Path_191 {
+	overflow: visible;
+	position: absolute;
+	width: 382.757px;
+	height: 45.081px;
+	transform: translate(0px, 0px) matrix(1,0,0,1,0,0) rotate(180deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+#Load_bc {
+	left: 26.757px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 284px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(255,255,255,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Config {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 352px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643 {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26 {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26 {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Config {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#Btn_Calculate {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 431px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_bi {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bj {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bj {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Calculate {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+#Btn_PersonalDetails {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 510px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_ed {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_ee {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_ee {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Personal_details {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+
+
+#Btn_Upload {
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 59px;
+	top: 589px;
+	overflow: visible;
+	/* cursor: pointer; */
+}
+#Group_643_bm {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bn {
+	fill: rgba(233,234,244,1);
+}
+.Rectangle_26_bn {
+	position: absolute;
+	overflow: visible;
+	width: 325px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Upload {
+	left: 25px;
+	top: 10px;
+	position: absolute;
+	overflow: visible;
+	width: 287px;
+	height: 22px;
+	text-align: left;
+	font-family: Mokoko;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 1px;
+	text-transform: uppercase;
+}
+#EAsyAnon_AutoAudit__Version_10 {
+	left: 58px;
+	top: 990px;
+	position: absolute;
+	overflow: visible;
+	width: 320px;
+	height: 42px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 16px;
+	color: rgba(78,79,86,1);
+	letter-spacing: 0.2px;
+}
+#Button_small {
+	position: absolute;
+	width: 250px;
+	height: 45px;
+	left: 1312px;
+	top: 611.537px;
+	overflow: visible;
+	--web-animation: fadein undefineds undefined;
+	--web-action-type: view;
+	--web-action-target: Config;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Rectangle_26_bs {
+	fill: rgba(9,46,204,1);
+}
+.Rectangle_26_bs {
+	position: absolute;
+	overflow: visible;
+	width: 250px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+}
+#Config_bt {
+	left: 27px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 250px;
+	height: 21px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(240,242,248,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#Buttons_AutoAudit {
+	position: absolute;
+	width: 171px;
+	height: 43px;
+	left: 1654px;
+	top: 82px;
+	overflow: visible;
+}
+#Group_693 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 64px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_4 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_4 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#square {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.square {
+	position: absolute;
+	overflow: visible;
+	width: 20px;
+	height: 20px;
+	left: 13px;
+	top: 13px;
+}
+#Group_694 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 128px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_2 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_2 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#x {
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	left: 13px;
+	top: 13px;
+	overflow: visible;
+}
+#Line_239 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_239 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_240 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_240 {
+	overflow: visible;
+	position: absolute;
+	width: 19.828px;
+	height: 19.828px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Group_695 {
+	position: absolute;
+	width: 43px;
+	height: 43px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Ellipse_3 {
+	fill: rgba(255,255,255,1);
+}
+.Ellipse_3 {
+	filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.161));
+	position: absolute;
+	overflow: visible;
+	width: 52px;
+	height: 52px;
+	left: 0px;
+	top: 0px;
+}
+#Line_241 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_241 {
+	overflow: visible;
+	position: absolute;
+	width: 17px;
+	height: 17px;
+	transform: translate(-1562px, -82px) matrix(1,0,0,1,1574.9999,95) rotate(135deg);
+	transform-origin: center;
+	left: 0px;
+	top: 0px;
+}
+#Back_Button_small {
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 1140px;
+	top: 611px;
+	overflow: visible;
+	--web-animation: fadein undefineds undefined;
+	--web-action-type: view;
+	--web-action-target: Startseite_web;
+	cursor: pointer;
+}
+#Button_blue_ACTIVATE_b {
+	mix-blend-mode: normal;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Path_193 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_193 {
+	overflow: visible;
+	position: absolute;
+	width: 154px;
+	height: 45px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Exit {
+	left: 42px;
+	top: 11px;
+	position: absolute;
+	overflow: visible;
+	width: 113px;
+	height: 21px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: 400;
+	font-size: 16px;
+	color: rgba(9,46,204,1);
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+}
+#arrow-left {
+	position: absolute;
+	width: 11px;
+	height: 10.513px;
+	left: 20px;
+	top: 14.484px;
+	overflow: visible;
+}
+#Line_250 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_250 {
+	overflow: visible;
+	position: absolute;
+	width: 13px;
+	height: 2px;
+	left: 0px;
+	top: 5.513px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Path_195 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_195 {
+	overflow: visible;
+	position: absolute;
+	width: 7.671px;
+	height: 13.341px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Input_Field {
+	position: absolute;
+	width: 654.018px;
+	height: 48px;
+	left: 842.982px;
+	top: 508px;
+	overflow: visible;
+}
+#METADATA_ce {
+	display: none;
+	left: -2.982px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cf {
+	fill: rgba(255,255,255,1);
+}
+.Area_cf {
+	overflow: visible;
+	position: absolute;
+	width: 654.018px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#JSONFile_Name {
+	left: 13.018px;
+	top: 16px;
+	position: absolute;
+	overflow: visible;
+	width: 221px;
+	white-space: nowrap;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 14px;
+	color: rgba(78,79,86,1);
+}
+#Icon_ch {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 624.018px;
+	top: 15px;
+	display: none;
+	overflow: visible;
+}
+#METADATA_ci {
+	display: none;
+	left: 0px;
+	top: -9px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Area_cj {
+	opacity: 0;
+	fill: rgba(253,73,198,0.349);
+}
+.Area_cj {
+	position: absolute;
+	overflow: visible;
+	width: 18px;
+	height: 18px;
+	left: 0px;
+	top: 0px;
+}
+#Icon_ck {
+	position: absolute;
+	width: 15.677px;
+	height: 13.673px;
+	left: 1.304px;
+	top: 3.598px;
+	overflow: visible;
+}
+#METADATA_cl {
+	display: none;
+	left: -0.262px;
+	top: -10.349px;
+	position: absolute;
+	overflow: hidden;
+	width: 11px;
+	height: 10px;
+	text-align: left;
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	font-size: 3px;
+}
+#Path_cm {
+	fill: rgba(0,0,0,0);
+	stroke: rgba(62,62,62,1);
+	stroke-width: 1.5px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_cm {
+	overflow: visible;
+	position: absolute;
+	width: 17.177px;
+	height: 15.173px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Label_cn {
+	display: none;
+	left: -2.982px;
+	top: -26px;
+	position: absolute;
+	overflow: visible;
+	width: 38px;
+	white-space: nowrap;
+	line-height: 19px;
+	margin-top: -3px;
+	text-align: left;
+	font-family: Noto Sans;
+	font-style: normal;
+	font-weight: bold;
+	font-size: 13px;
+	color: rgba(28,33,38,1);
+	letter-spacing: 0.4px;
+}
+#This_step_is_completely_local_ {
+	left: 593px;
+	top: 278px;
+	position: absolute;
+	overflow: visible;
+	width: 645px;
+	height: 148px;
+	line-height: 26px;
+	margin-top: -4px;
+	text-align: left;
+	font-family: "Source Sans 3";
+	font-style: normal;
+	font-weight: normal;
+	font-size: 18px;
+	color: rgba(0,0,0,1);
+	letter-spacing: 0.2px;
+}
+#Btn_loadjson {
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 1513px;
+	top: 508px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Upload_cq {
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+}
+#Base {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: miter;
+	stroke-linecap: butt;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Base {
+	overflow: visible;
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#upload {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 15px;
+	top: 15px;
+	overflow: visible;
+}
+#Path_20 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_20 {
+	overflow: visible;
+	position: absolute;
+	width: 20px;
+	height: 8px;
+	left: 0px;
+	top: 12px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Path_21 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_21 {
+	overflow: visible;
+	position: absolute;
+	width: 12.828px;
+	height: 7.414px;
+	left: 4px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_2 {
+	fill: transparent;
+	stroke: rgba(9,46,204,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_2 {
+	overflow: visible;
+	position: absolute;
+	width: 2px;
+	height: 14px;
+	left: 9px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Btn_loadcsv {
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 1513px;
+	top: 422px;
+	overflow: visible;
+	cursor: pointer;
+}
+#Upload_cx {
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	overflow: visible;
+	fill: rgba(9,46,204,1);
+}
+#Base_cy {
+	fill: rgba(9,46,204,1);
+}
+.Base_cy {
+	overflow: visible;
+	position: absolute;
+	width: 48px;
+	height: 48px;
+	left: 0px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#upload_cz {
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	left: 15px;
+	top: 15px;
+	overflow: visible;
+}
+#Path_20_c {
+	fill: transparent;
+	stroke: rgba(255,255,255,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_20_c {
+	overflow: visible;
+	position: absolute;
+	width: 20px;
+	height: 8px;
+	left: 0px;
+	top: 12px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Path_21_c {
+	fill: transparent;
+	stroke: rgba(255,255,255,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Path_21_c {
+	overflow: visible;
+	position: absolute;
+	width: 12.828px;
+	height: 7.414px;
+	left: 4px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}
+#Line_2_c {
+	fill: transparent;
+	stroke: rgba(255,255,255,1);
+	stroke-width: 2px;
+	stroke-linejoin: round;
+	stroke-linecap: round;
+	stroke-miterlimit: 4;
+	shape-rendering: auto;
+}
+.Line_2_c {
+	overflow: visible;
+	position: absolute;
+	width: 2px;
+	height: 14px;
+	left: 9px;
+	top: 0px;
+	transform: matrix(1,0,0,1,0,0);
+}

@@ -1,0 +1,251 @@
+gender,region,age,studied_credits,final_result
+F,Birmingham,24,60,1
+F,Sheffield,32,60,2
+F,Nottingham,28,120,3
+F,Southampton,25,120,4
+F,Newcastle,24,60,5
+F,Bristol,28,120,1
+F,Newcastle,28,60,2
+F,Liverpool,21,60,3
+F,Newcastle,25,60,4
+F,Southampton,20,120,5
+F,Leeds,19,120,1
+F,Southampton,29,60,2
+F,Newcastle,23,60,3
+F,Southampton,19,120,4
+F,Manchester,18,180,5
+F,Liverpool,29,120,1
+F,Nottingham,29,120,2
+F,Leeds,34,60,3
+F,Bristol,27,60,4
+F,London,33,120,5
+F,Nottingham,32,60,1
+F,London,32,60,2
+F,Liverpool,29,90,3
+F,Leeds,20,60,4
+F,Birmingham,22,60,5
+F,Bristol,24,60,1
+F,Manchester,26,120,2
+F,Birmingham,24,270,3
+F,Liverpool,35,60,4
+F,Nottingham,21,60,5
+F,Manchester,31,60,1
+F,Southampton,35,60,2
+F,Newcastle,26,60,3
+F,Manchester,19,60,4
+F,Liverpool,32,60,5
+F,Sheffield,24,120,1
+F,Newcastle,29,120,2
+F,London,25,120,3
+F,Bristol,32,60,4
+F,London,20,60,5
+F,Manchester,31,60,1
+F,London,34,120,2
+F,Liverpool,21,240,3
+F,Southampton,35,240,4
+F,Nottingham,25,120,5
+F,Bristol,21,60,1
+F,London,19,60,2
+F,London,23,60,3
+F,Manchester,27,60,4
+F,Nottingham,21,120,5
+F,Birmingham,35,60,1
+F,London,29,120,2
+F,Liverpool,19,120,3
+F,Sheffield,27,135,4
+F,Bristol,21,120,5
+F,London,31,60,1
+F,Liverpool,33,60,2
+M,Liverpool,32,120,3
+M,Bristol,25,240,4
+M,Birmingham,31,60,5
+M,Liverpool,25,60,1
+M,Sheffield,33,60,2
+M,Liverpool,30,180,3
+M,Liverpool,35,60,4
+M,Liverpool,32,120,5
+M,Southampton,30,60,1
+M,Southampton,26,120,2
+M,Birmingham,32,120,3
+M,London,30,120,4
+M,Liverpool,18,60,5
+M,Nottingham,24,60,1
+M,London,26,120,2
+M,Birmingham,18,120,3
+M,Leeds,29,60,4
+M,London,25,180,5
+M,London,28,90,1
+M,Newcastle,34,60,2
+M,Manchester,25,120,3
+M,Newcastle,20,60,4
+M,Sheffield,20,60,5
+M,Southampton,18,120,1
+M,Southampton,22,120,2
+M,Manchester,27,60,3
+M,Bristol,24,60,4
+M,Bristol,26,120,5
+M,Birmingham,24,60,1
+M,Manchester,26,60,2
+M,London,25,60,3
+M,Bristol,29,120,4
+M,Liverpool,19,60,5
+M,Nottingham,18,60,1
+M,London,33,60,2
+M,Sheffield,22,120,3
+M,Liverpool,20,60,4
+M,Liverpool,29,60,5
+M,Manchester,25,60,1
+M,Birmingham,20,60,2
+M,Sheffield,18,60,3
+M,Bristol,20,60,4
+M,Manchester,22,150,5
+M,Bristol,32,120,1
+M,Manchester,31,60,2
+M,Manchester,20,60,3
+M,Manchester,18,240,4
+M,Birmingham,22,120,5
+M,Manchester,31,60,1
+M,Leeds,24,60,2
+M,Nottingham,26,60,3
+M,Bristol,32,60,4
+M,London,32,120,5
+M,Newcastle,27,120,1
+M,Sheffield,30,60,2
+M,Southampton,24,120,3
+M,Birmingham,34,120,4
+M,London,21,60,5
+M,Liverpool,22,60,1
+M,Leeds,24,120,2
+M,Southampton,30,60,3
+M,Newcastle,32,120,4
+M,London,28,90,5
+M,Southampton,21,120,1
+M,London,30,180,2
+M,Leeds,24,120,3
+M,Newcastle,19,135,4
+M,Liverpool,27,60,5
+M,Manchester,30,60,1
+F,Pennsylvania,23,120,2
+F,Illinois,29,120,3
+F,Texas,29,120,4
+F,New York,28,120,5
+F,North Carolina,24,120,1
+F,Ohio,18,60,2
+F,Ohio,18,60,3
+F,Pennsylvania,30,150,4
+F,Georgia,26,60,5
+F,Florida,20,60,1
+F,Georgia,24,120,2
+F,Florida,23,60,3
+F,Georgia,25,60,4
+F,North Carolina,26,150,5
+F,New York,22,60,1
+F,New York,18,60,2
+F,Texas,27,240,3
+F,Michigan,29,120,4
+F,New York,32,180,5
+F,New York,26,60,1
+F,Illinois,34,60,2
+F,Illinois,34,120,3
+F,Texas,29,120,4
+F,Michigan,24,120,5
+F,Pennsylvania,19,60,1
+F,Illinois,20,60,2
+F,Pennsylvania,34,60,3
+F,California,22,60,4
+F,Illinois,34,60,5
+F,North Carolina,34,60,1
+F,Michigan,34,120,2
+F,Texas,19,60,3
+F,California,19,60,4
+F,Michigan,22,60,5
+F,North Carolina,18,60,1
+F,Michigan,18,60,2
+F,North Carolina,19,60,3
+F,North Carolina,29,120,4
+F,Pennsylvania,23,60,5
+F,Georgia,21,60,1
+F,California,28,60,2
+F,Michigan,34,60,3
+F,Florida,23,60,4
+F,California,22,120,5
+F,Georgia,19,60,1
+F,California,23,60,2
+F,New York,28,120,3
+F,Florida,33,60,4
+F,Georgia,33,60,5
+F,Pennsylvania,18,60,1
+F,Michigan,26,60,2
+F,Ohio,23,60,3
+F,Georgia,33,60,4
+F,Texas,20,60,5
+F,Michigan,21,60,1
+F,Georgia,20,60,2
+F,New York,24,60,3
+F,Ohio,26,60,4
+F,New York,18,120,5
+F,Ohio,25,60,1
+F,Texas,24,120,2
+F,Michigan,35,60,3
+F,Pennsylvania,25,60,4
+F,New York,18,120,5
+F,New York,28,120,1
+F,North Carolina,35,120,2
+F,Ohio,27,60,3
+F,Illinois,20,120,4
+F,Michigan,24,60,5
+F,Ohio,33,60,1
+F,North Carolina,33,60,2
+F,California,34,120,3
+M,Ohio,19,60,4
+M,Pennsylvania,18,60,5
+M,Michigan,33,120,1
+M,North Carolina,29,60,2
+M,California,22,60,3
+M,Florida,22,60,4
+M,North Carolina,26,180,5
+M,Florida,26,120,1
+M,Michigan,20,60,2
+M,New York,33,60,3
+M,North Carolina,33,60,4
+M,Texas,20,60,5
+M,Florida,18,60,1
+M,Pennsylvania,28,120,2
+M,Texas,34,120,3
+M,Georgia,25,60,4
+M,Georgia,21,180,5
+M,California,23,60,1
+M,New York,25,180,2
+M,Michigan,20,60,3
+M,North Carolina,33,120,4
+M,Illinois,20,120,5
+M,Pennsylvania,35,60,1
+M,Florida,31,120,2
+M,Michigan,35,60,3
+M,Texas,19,60,4
+M,Georgia,20,60,5
+M,Pennsylvania,33,60,1
+M,Illinois,26,135,2
+M,North Carolina,21,60,3
+M,California,18,90,4
+M,Illinois,21,180,5
+M,Pennsylvania,18,240,1
+M,Illinois,31,120,2
+M,Pennsylvania,33,180,3
+M,Pennsylvania,25,60,4
+M,Ohio,24,60,5
+M,Florida,20,120,1
+M,Georgia,34,60,2
+M,Ohio,18,120,3
+M,North Carolina,33,120,4
+M,Ohio,29,120,5
+M,New York,31,60,1
+M,New York,23,60,2
+M,Georgia,23,240,3
+M,Illinois,30,60,4
+M,Florida,25,120,5
+M,Georgia,19,120,1
+M,Pennsylvania,18,60,2
+M,Texas,32,60,3
+M,Florida,18,60,4
+M,Florida,22,60,5

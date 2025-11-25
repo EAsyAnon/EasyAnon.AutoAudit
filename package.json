@@ -1,0 +1,136 @@
+{
+  "name": "AutoAudit",
+  "version": "1.0.0",
+  "description": "A tool to assess Re-identification Risk of a Tabular Dataset",
+  "author": "Deggendorf Institute of Technology",
+  "main": "main.js",
+  "devDependencies": {
+    "electron": "^25.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build-win": "electron-builder --win",
+    "build-mac": "electron-builder --mac",
+    "build-linux": "electron-builder --linux",
+    "dist": "npm run build",
+    "pack": "electron-builder --dir",
+    "build-python": "python build_python.py",
+    "prebuild": "npm run build-python",
+    "dev": "electron . --dev"
+  },
+  "build": {
+    "appId": "com.autoaudit.app",
+    "productName": "AutoAudit",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "package.json",
+      "app.py",
+      "wsgi.py",
+      "requirements/**/*",
+      "assets/**/*",
+      "views/**/*",
+      "!node_modules/**/*",
+      "!dist/**/*",
+      "!build/**/*",
+      "!.git/**/*",
+      "!python-dist/**/*",
+      "!__pycache__/**/*",
+      "!*.pyc",
+      "!.env",
+      "!venv/**/*"
+    ],
+    "extraResources": [
+      {
+        "from": "python-dist",
+        "to": "python",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "app.py",
+        "to": "app.py"
+      },
+      {
+        "from": "wsgi.py",
+        "to": "wsgi.py"
+      },
+      {
+        "from": "requirements",
+        "to": "requirements",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "assets",
+        "to": "assets",
+        "filter": ["**/*"]
+      },
+      {
+        "from": "views",
+        "to": "views",
+        "filter": ["**/*"]
+      }
+    ],
+    "asarUnpack": [
+      "python/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/easyanon.ico",
+      "artifactName": "${productName}-setup-${version}.exe",
+      "forceCodeSigning": false
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["x64", "arm64"]
+        }
+      ],
+      "icon": "assets/easyanon.ico",
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/easyanon.ico",
+      "category": "Utility"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "installerIcon": "assets/easyanon.ico",
+      "uninstallerIcon": "assets/easyanon.ico",
+      "artifactName": "${productName}-setup-${version}.exe"
+    },
+    "dmg": {
+      "contents": [
+        {
+          "x": 130,
+          "y": 220
+        },
+        {
+          "x": 410,
+          "y": 220,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    }
+  }
+}

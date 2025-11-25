@@ -1,0 +1,123 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": [
+    "metadata",
+    "contextual_information",
+    "statistics",
+    "correlations"
+  ],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": [
+        "original_dataset_hash",
+        "miet_version",
+        "miet_processing_date"
+      ],
+      "properties": {
+        "original_dataset_hash": {
+          "type": "string",
+          "pattern": "^[a-fA-F0-9]{64}$",
+          "description": "The SHA-256 hash of the original dataset.",
+          "example": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "miet_version": {
+          "type": "string",
+          "description": "Version of the MIET module that processed the dataset.",
+          "example": "1.2"
+        },
+        "miet_processing_date": {
+          "type": "string",
+          "format": "date",
+          "description": "Date when the MIET was processed.",
+          "example": "2024-06-05"
+        }
+      }
+    },
+    "contextual_information": {
+      "type": "object",
+      "required": [
+        "dataset_domain",
+        "dataset_type"   
+      ],
+      "properties": {
+        "dataset_domain": {
+          "type": "string",
+          "example": "healthcare"          
+        },
+        "dataset_type": {
+          "type": "string",
+          "enum": [
+            "microdata", 
+            "person-level",
+            "event-level",
+            "longitudinal",
+            "DIACOM"
+          ]
+        }
+      }
+    },
+    "statistics": {
+      "type": "object",
+      "properties": {
+        "to_do": {
+          "type": "string",
+          "description": "Todo: Statistiken aus dem SRS Dokument übernehmen // aus der aktuellen meta.json"
+        }
+      }
+    },
+    "correlations": {
+      "type": "object",
+      "properties": {
+        "to_do": {
+          "type": "string",
+          "description": "ToDo: Statistiken aus dem SRS Dokument übernehmen // aus der aktuellen meta.json"
+        }
+      }
+    },
+    "attribute_scoring": {
+      "type": "object",
+      "description": "Scores assigned by user to each attribute.",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "identifier": {
+            "type": "boolean",
+            "description": "Indicates if the user marked the attribute as an Identifier."
+          },
+          "quasi_identifier": {
+            "type": "boolean",
+            "description": "Indicates if the user marked the attribute as a Quasi-Identifier."
+          },
+          "sensitive_identifier": {
+            "type": "boolean",
+            "description": "Indicates if the user marked the attribute as Sensitive."
+          },
+          "target": {
+            "type": "boolean",
+            "description": "Indicates if the user marked the attribute as a Target."
+          },
+          "sensitivity": {
+            "type": "number",
+            "format": "float",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "Sensitivity score (0-1) assigned by the user."
+          },
+          "importance": {
+            "type": "number",
+            "format": "float",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "Importance score (0-1) assigned by the user."
+          }
+        }
+      }
+    },
+    "recommendation": {
+      "type": "object",
+      "description": "Recommendation for each attribute on how to anonymize it."
+    }
+  }
+}
